@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-11-28T16:58:45Z",
+ "erstellt": "2026-11-28T17:54:41Z",
  "saison": 2026,
  "spieltag": 12,
  "erster_anpfiff": "2026-12-04T20:30",
@@ -65,7 +65,7 @@
      "diff": 20
     },
     "auswaerts": {
-     "platz": 9,
+     "platz": 10,
      "punkte": 13,
      "spiele": 11,
      "tore": 16,
@@ -598,7 +598,7 @@
      "diff": 2
     },
     "auswaerts": {
-     "platz": 8,
+     "platz": 9,
      "punkte": 13,
      "spiele": 11,
      "tore": 16,
@@ -859,8 +859,8 @@
    "tabelle": {
     "heim": {
      "platz": 7,
-     "punkte": 15,
-     "spiele": 10,
+     "punkte": 16,
+     "spiele": 11,
      "tore": 16,
      "gegentore": 20,
      "diff": -4
@@ -1131,9 +1131,9 @@
      "diff": -7
     },
     "auswaerts": {
-     "platz": 10,
-     "punkte": 13,
-     "spiele": 10,
+     "platz": 8,
+     "punkte": 14,
+     "spiele": 11,
      "tore": 15,
      "gegentore": 15,
      "diff": 0
