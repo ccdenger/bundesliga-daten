@@ -9694,8 +9694,8 @@
    "tla": null,
    "wikidataId": "Q141971"
   },
-  "lastUpdateDateTime": "2026-11-28T16:24:38.527",
-  "matchIsFinished": false,
+  "lastUpdateDateTime": "2026-11-28T17:23:49.047",
+  "matchIsFinished": true,
   "matchResults": [
    {
     "resultID": 131865,
@@ -9710,7 +9710,7 @@
    {
     "resultID": 131866,
     "resultName": "Endergebnis",
-    "pointsTeam1": 0,
+    "pointsTeam1": 2,
     "pointsTeam2": 1,
     "resultOrderID": 2,
     "resultTypeID": 2,
@@ -9730,6 +9730,32 @@
     "isPenalty": false,
     "isOwnGoal": false,
     "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154164,
+    "scoreTeam1": 1,
+    "scoreTeam2": 1,
+    "matchMinute": 85,
+    "goalGetterID": 18976,
+    "goalGetterName": "P. Tietz",
+    "scoringTeamId": 81,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154166,
+    "scoreTeam1": 2,
+    "scoreTeam2": 1,
+    "matchMinute": 92,
+    "goalGetterID": 19551,
+    "goalGetterName": "A. Caci",
+    "scoringTeamId": 81,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": true,
     "comment": null
    }
   ],
@@ -9772,8 +9798,8 @@
    "tla": null,
    "wikidataId": "Q15789"
   },
-  "lastUpdateDateTime": "2026-11-28T15:35:13.947",
-  "matchIsFinished": false,
+  "lastUpdateDateTime": "2026-11-28T17:22:19.7",
+  "matchIsFinished": true,
   "matchResults": [
    {
     "resultID": 131867,
@@ -9836,8 +9862,8 @@
    "tla": null,
    "wikidataId": null
   },
-  "lastUpdateDateTime": "2026-11-28T16:56:17.803",
-  "matchIsFinished": false,
+  "lastUpdateDateTime": "2026-11-28T17:20:50.94",
+  "matchIsFinished": true,
   "matchResults": [
    {
     "resultID": 131869,
@@ -9966,8 +9992,8 @@
    "tla": null,
    "wikidataId": "Q32494"
   },
-  "lastUpdateDateTime": "2026-11-28T16:50:29.837",
-  "matchIsFinished": false,
+  "lastUpdateDateTime": "2026-11-28T17:28:02.89",
+  "matchIsFinished": true,
   "matchResults": [
    {
     "resultID": 131871,
@@ -9982,7 +10008,7 @@
    {
     "resultID": 131872,
     "resultName": "Endergebnis",
-    "pointsTeam1": 5,
+    "pointsTeam1": 8,
     "pointsTeam2": 1,
     "resultOrderID": 2,
     "resultTypeID": 2,
@@ -10067,6 +10093,45 @@
     "isPenalty": false,
     "isOwnGoal": false,
     "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154161,
+    "scoreTeam1": 6,
+    "scoreTeam2": 1,
+    "matchMinute": 73,
+    "goalGetterID": 23561,
+    "goalGetterName": "D. Zeitler",
+    "scoringTeamId": 31,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154165,
+    "scoreTeam1": 7,
+    "scoreTeam2": 1,
+    "matchMinute": 85,
+    "goalGetterID": 27242,
+    "goalGetterName": "G. Vidovic",
+    "scoringTeamId": 31,
+    "isPenalty": true,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154167,
+    "scoreTeam1": 8,
+    "scoreTeam2": 1,
+    "matchMinute": 96,
+    "goalGetterID": 19565,
+    "goalGetterName": "Felix Götze",
+    "scoringTeamId": 31,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": true,
     "comment": null
    }
   ],
