@@ -10174,8 +10174,8 @@
    "tla": null,
    "wikidataId": "Q38245"
   },
-  "lastUpdateDateTime": "2026-11-28T19:53:25.063",
-  "matchIsFinished": false,
+  "lastUpdateDateTime": "2026-11-28T20:24:54.263",
+  "matchIsFinished": true,
   "matchResults": [
    {
     "resultID": 131893,
@@ -10217,8 +10217,8 @@
     "scoreTeam1": 1,
     "scoreTeam2": 1,
     "matchMinute": 47,
-    "goalGetterID": 23685,
-    "goalGetterName": "Younes Ebnoutalib",
+    "goalGetterID": 18704,
+    "goalGetterName": "A. Knauff",
     "scoringTeamId": 91,
     "isPenalty": false,
     "isOwnGoal": false,
