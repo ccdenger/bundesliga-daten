@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-11-28T14:59:25Z",
+ "erstellt": "2026-11-28T15:57:18Z",
  "saison": 2026,
  "spieltag": 12,
  "erster_anpfiff": "2026-12-04T20:30",
@@ -65,12 +65,12 @@
      "diff": 20
     },
     "auswaerts": {
-     "platz": 15,
-     "punkte": 11,
+     "platz": 10,
+     "punkte": 13,
      "spiele": 11,
-     "tore": 8,
-     "gegentore": 15,
-     "diff": -7
+     "tore": 13,
+     "gegentore": 16,
+     "diff": -3
     }
    },
    "form": {
@@ -196,12 +196,12 @@
      "diff": 18
     },
     "auswaerts": {
-     "platz": 14,
-     "punkte": 11,
+     "platz": 15,
+     "punkte": 10,
      "spiele": 11,
      "tore": 19,
-     "gegentore": 22,
-     "diff": -3
+     "gegentore": 23,
+     "diff": -4
     }
    },
    "form": {
@@ -464,7 +464,7 @@
      "diff": 11
     },
     "auswaerts": {
-     "platz": 13,
+     "platz": 14,
      "punkte": 12,
      "spiele": 10,
      "tore": 16,
@@ -590,7 +590,7 @@
    ],
    "tabelle": {
     "heim": {
-     "platz": 12,
+     "platz": 13,
      "punkte": 12,
      "spiele": 10,
      "tore": 23,
@@ -598,12 +598,12 @@
      "diff": 2
     },
     "auswaerts": {
-     "platz": 10,
+     "platz": 8,
      "punkte": 13,
      "spiele": 11,
-     "tore": 12,
+     "tore": 16,
      "gegentore": 15,
-     "diff": -3
+     "diff": 1
     }
    },
    "form": {
@@ -724,15 +724,15 @@
    ],
    "tabelle": {
     "heim": {
-     "platz": 17,
-     "punkte": 8,
+     "platz": 16,
+     "punkte": 10,
      "spiele": 11,
-     "tore": 8,
+     "tore": 9,
      "gegentore": 26,
-     "diff": -18
+     "diff": -17
     },
     "auswaerts": {
-     "platz": 11,
+     "platz": 12,
      "punkte": 13,
      "spiele": 11,
      "tore": 10,
@@ -992,12 +992,12 @@
    ],
    "tabelle": {
     "heim": {
-     "platz": 16,
-     "punkte": 8,
+     "platz": 17,
+     "punkte": 7,
      "spiele": 11,
-     "tore": 5,
-     "gegentore": 11,
-     "diff": -6
+     "tore": 6,
+     "gegentore": 16,
+     "diff": -10
     },
     "auswaerts": {
      "platz": 1,
@@ -1123,15 +1123,15 @@
    ],
    "tabelle": {
     "heim": {
-     "platz": 9,
+     "platz": 11,
      "punkte": 13,
      "spiele": 11,
      "tore": 17,
-     "gegentore": 20,
-     "diff": -3
+     "gegentore": 24,
+     "diff": -7
     },
     "auswaerts": {
-     "platz": 8,
+     "platz": 9,
      "punkte": 13,
      "spiele": 10,
      "tore": 15,

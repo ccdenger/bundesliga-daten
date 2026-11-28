@@ -9694,14 +9694,14 @@
    "tla": null,
    "wikidataId": "Q141971"
   },
-  "lastUpdateDateTime": "2026-11-28T15:35:12.597",
+  "lastUpdateDateTime": "2026-11-28T16:24:38.527",
   "matchIsFinished": false,
   "matchResults": [
    {
     "resultID": 131865,
     "resultName": "Halbzeit",
     "pointsTeam1": 0,
-    "pointsTeam2": 0,
+    "pointsTeam2": 1,
     "resultOrderID": 1,
     "resultTypeID": 1,
     "resultTypeKind": "HalfTime",
@@ -9711,14 +9711,28 @@
     "resultID": 131866,
     "resultName": "Endergebnis",
     "pointsTeam1": 0,
-    "pointsTeam2": 0,
+    "pointsTeam2": 1,
     "resultOrderID": 2,
     "resultTypeID": 2,
     "resultTypeKind": "After90Minutes",
     "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
    }
   ],
-  "goals": [],
+  "goals": [
+   {
+    "goalID": 154132,
+    "scoreTeam1": 0,
+    "scoreTeam2": 1,
+    "matchMinute": 37,
+    "goalGetterID": 22667,
+    "goalGetterName": "M. Aebischer",
+    "scoringTeamId": 80,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ],
   "location": {
    "locationID": 1533,
    "locationCity": "Mainz",
@@ -9822,13 +9836,13 @@
    "tla": null,
    "wikidataId": null
   },
-  "lastUpdateDateTime": "2026-11-28T15:38:12.773",
+  "lastUpdateDateTime": "2026-11-28T16:56:17.803",
   "matchIsFinished": false,
   "matchResults": [
    {
     "resultID": 131869,
     "resultName": "Halbzeit",
-    "pointsTeam1": 0,
+    "pointsTeam1": 3,
     "pointsTeam2": 0,
     "resultOrderID": 1,
     "resultTypeID": 1,
@@ -9838,7 +9852,7 @@
    {
     "resultID": 131870,
     "resultName": "Endergebnis",
-    "pointsTeam1": 1,
+    "pointsTeam1": 5,
     "pointsTeam2": 0,
     "resultOrderID": 2,
     "resultTypeID": 2,
@@ -9854,6 +9868,58 @@
     "matchMinute": 8,
     "goalGetterID": 18968,
     "goalGetterName": "M. Bülter",
+    "scoringTeamId": 65,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154135,
+    "scoreTeam1": 2,
+    "scoreTeam2": 0,
+    "matchMinute": 16,
+    "goalGetterID": 21344,
+    "goalGetterName": "S. El Mala",
+    "scoringTeamId": 65,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154136,
+    "scoreTeam1": 3,
+    "scoreTeam2": 0,
+    "matchMinute": 39,
+    "goalGetterID": 18968,
+    "goalGetterName": "M. Bülter",
+    "scoringTeamId": 65,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154154,
+    "scoreTeam1": 4,
+    "scoreTeam2": 0,
+    "matchMinute": 63,
+    "goalGetterID": 18968,
+    "goalGetterName": "M. Bülter",
+    "scoringTeamId": 65,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154158,
+    "scoreTeam1": 5,
+    "scoreTeam2": 0,
+    "matchMinute": 68,
+    "goalGetterID": 21344,
+    "goalGetterName": "S. El Mala",
     "scoringTeamId": 65,
     "isPenalty": false,
     "isOwnGoal": false,
@@ -9900,13 +9966,13 @@
    "tla": null,
    "wikidataId": "Q32494"
   },
-  "lastUpdateDateTime": "2026-11-28T15:35:19.197",
+  "lastUpdateDateTime": "2026-11-28T16:50:29.837",
   "matchIsFinished": false,
   "matchResults": [
    {
     "resultID": 131871,
     "resultName": "Halbzeit",
-    "pointsTeam1": 0,
+    "pointsTeam1": 3,
     "pointsTeam2": 0,
     "resultOrderID": 1,
     "resultTypeID": 1,
@@ -9916,15 +9982,94 @@
    {
     "resultID": 131872,
     "resultName": "Endergebnis",
-    "pointsTeam1": 0,
-    "pointsTeam2": 0,
+    "pointsTeam1": 5,
+    "pointsTeam2": 1,
     "resultOrderID": 2,
     "resultTypeID": 2,
     "resultTypeKind": "After90Minutes",
     "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
    }
   ],
-  "goals": [],
+  "goals": [
+   {
+    "goalID": 154133,
+    "scoreTeam1": 1,
+    "scoreTeam2": 0,
+    "matchMinute": 21,
+    "goalGetterID": 23538,
+    "goalGetterName": "Jano ter Horst",
+    "scoringTeamId": 31,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154134,
+    "scoreTeam1": 2,
+    "scoreTeam2": 0,
+    "matchMinute": 39,
+    "goalGetterID": 24968,
+    "goalGetterName": "S. Marino",
+    "scoringTeamId": 31,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154148,
+    "scoreTeam1": 3,
+    "scoreTeam2": 0,
+    "matchMinute": 49,
+    "goalGetterID": 24968,
+    "goalGetterName": "S. Marino",
+    "scoringTeamId": 31,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": true,
+    "comment": null
+   },
+   {
+    "goalID": 154151,
+    "scoreTeam1": 4,
+    "scoreTeam2": 0,
+    "matchMinute": 55,
+    "goalGetterID": 19135,
+    "goalGetterName": "S. Tigges",
+    "scoringTeamId": 31,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154152,
+    "scoreTeam1": 5,
+    "scoreTeam2": 0,
+    "matchMinute": 57,
+    "goalGetterID": 24968,
+    "goalGetterName": "S. Marino",
+    "scoringTeamId": 31,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154153,
+    "scoreTeam1": 5,
+    "scoreTeam2": 1,
+    "matchMinute": 59,
+    "goalGetterID": 24981,
+    "goalGetterName": "A. Aouchiche",
+    "scoringTeamId": 9,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ],
   "location": {
    "locationID": 1482,
    "locationCity": "Paderborn",
