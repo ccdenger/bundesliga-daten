@@ -10291,8 +10291,8 @@
    "tla": null,
    "wikidataId": null
   },
-  "lastUpdateDateTime": "2026-11-29T16:44:00.49",
-  "matchIsFinished": false,
+  "lastUpdateDateTime": "2026-11-29T17:25:21.69",
+  "matchIsFinished": true,
   "matchResults": [
    {
     "resultID": 131926,
@@ -10308,7 +10308,7 @@
     "resultID": 131927,
     "resultName": "Endergebnis",
     "pointsTeam1": 2,
-    "pointsTeam2": 1,
+    "pointsTeam2": 2,
     "resultOrderID": 2,
     "resultTypeID": 2,
     "resultTypeKind": "After90Minutes",
@@ -10354,6 +10354,19 @@
     "isOwnGoal": false,
     "isOvertime": false,
     "comment": null
+   },
+   {
+    "goalID": 154230,
+    "scoreTeam1": 2,
+    "scoreTeam2": 2,
+    "matchMinute": 93,
+    "goalGetterID": 18529,
+    "goalGetterName": "C. Baumgartner",
+    "scoringTeamId": 1635,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": true,
+    "comment": null
    }
   ],
   "location": {
@@ -10395,10 +10408,58 @@
    "tla": null,
    "wikidataId": "Q15755"
   },
-  "lastUpdateDateTime": "2026-09-10T17:31:33.25",
+  "lastUpdateDateTime": "2026-11-29T17:53:12.35",
   "matchIsFinished": false,
-  "matchResults": [],
-  "goals": [],
+  "matchResults": [
+   {
+    "resultID": 131944,
+    "resultName": "Halbzeit",
+    "pointsTeam1": 0,
+    "pointsTeam2": 0,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime",
+    "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+   },
+   {
+    "resultID": 131945,
+    "resultName": "Endergebnis",
+    "pointsTeam1": 0,
+    "pointsTeam2": 2,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes",
+    "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 154241,
+    "scoreTeam1": 0,
+    "scoreTeam2": 1,
+    "matchMinute": 12,
+    "goalGetterID": 19020,
+    "goalGetterName": "Y. Keitel",
+    "scoringTeamId": 95,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154249,
+    "scoreTeam1": 0,
+    "scoreTeam2": 2,
+    "matchMinute": 23,
+    "goalGetterID": 627,
+    "goalGetterName": "F. Rieder",
+    "scoringTeamId": 95,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ],
   "location": null,
   "numberOfViewers": null
  },
