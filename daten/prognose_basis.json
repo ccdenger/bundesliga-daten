@@ -1,12 +1,12 @@
 {
- "erstellt": "2026-11-29T17:55:23Z",
+ "erstellt": "2026-11-29T19:05:21Z",
  "saison": 2026,
  "spieltag": 12,
  "erster_anpfiff": "2026-12-04T20:30",
  "modell": {
-  "heimfaktor": 1.4352,
-  "torbasis": 1.2493,
-  "trainingsspiele": 403,
+  "heimfaktor": 1.4126,
+  "torbasis": 1.261,
+  "trainingsspiele": 404,
   "vorsaison_gewicht": 0.3,
   "schrumpfung": 2.0,
   "punkteschema": "4 exakt / 3 Tordifferenz / 2 Tendenz"
@@ -21,9 +21,9 @@
    "auswaerts_kurz_api": "Paderborn",
    "anpfiff": "2026-12-04T20:30",
    "lambda_heim": 3.389,
-   "lambda_auswaerts": 0.779,
-   "p_heimsieg": 0.8562,
-   "p_remis": 0.0935,
+   "lambda_auswaerts": 0.778,
+   "p_heimsieg": 0.8563,
+   "p_remis": 0.0934,
    "p_auswaertssieg": 0.0503,
    "modelltipp": {
     "heim": 3,
@@ -44,7 +44,7 @@
     },
     {
      "ergebnis": "4:0",
-     "p": 0.0851
+     "p": 0.0852
     },
     {
      "ergebnis": "3:1",
@@ -151,16 +151,16 @@
    "heim_kurz_api": "Leipzig",
    "auswaerts_kurz_api": "Mainz",
    "anpfiff": "2026-12-05T15:30",
-   "lambda_heim": 3.239,
-   "lambda_auswaerts": 1.118,
-   "p_heimsieg": 0.7822,
-   "p_remis": 0.1233,
-   "p_auswaertssieg": 0.0944,
+   "lambda_heim": 3.214,
+   "lambda_auswaerts": 1.128,
+   "p_heimsieg": 0.7773,
+   "p_remis": 0.1254,
+   "p_auswaertssieg": 0.0972,
    "modelltipp": {
     "heim": 3,
     "auswaerts": 1,
     "text": "3:1",
-    "erwartete_punkte": 1.831
+    "erwartete_punkte": 1.822
    },
    "zuversicht": "hoch",
    "tendenz_offen": false,
@@ -171,19 +171,19 @@
     },
     {
      "ergebnis": "2:1",
-     "p": 0.0752
+     "p": 0.0758
     },
     {
      "ergebnis": "3:0",
-     "p": 0.0726
+     "p": 0.072
     },
     {
      "ergebnis": "2:0",
-     "p": 0.0673
+     "p": 0.0672
     },
     {
      "ergebnis": "4:1",
-     "p": 0.0657
+     "p": 0.0652
     }
    ],
    "tabelle": {
@@ -285,31 +285,31 @@
    "heim_kurz_api": "Leverkusen",
    "auswaerts_kurz_api": "Gladbach",
    "anpfiff": "2026-12-05T15:30",
-   "lambda_heim": 3.122,
-   "lambda_auswaerts": 1.044,
-   "p_heimsieg": 0.7813,
-   "p_remis": 0.1263,
-   "p_auswaertssieg": 0.0924,
+   "lambda_heim": 3.108,
+   "lambda_auswaerts": 1.05,
+   "p_heimsieg": 0.7787,
+   "p_remis": 0.1275,
+   "p_auswaertssieg": 0.0939,
    "modelltipp": {
     "heim": 3,
     "auswaerts": 1,
     "text": "3:1",
-    "erwartete_punkte": 1.837
+    "erwartete_punkte": 1.832
    },
    "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "3:1",
-     "p": 0.0821
+     "p": 0.0822
     },
     {
      "ergebnis": "2:1",
-     "p": 0.0789
+     "p": 0.0793
     },
     {
      "ergebnis": "3:0",
-     "p": 0.0787
+     "p": 0.0783
     },
     {
      "ergebnis": "2:0",
@@ -317,17 +317,17 @@
     },
     {
      "ergebnis": "4:1",
-     "p": 0.0641
+     "p": 0.0639
     }
    ],
    "tabelle": {
     "heim": {
      "platz": 5,
      "punkte": 19,
-     "spiele": 10,
+     "spiele": 11,
      "tore": 24,
-     "gegentore": 17,
-     "diff": 7
+     "gegentore": 18,
+     "diff": 6
     },
     "auswaerts": {
      "platz": 18,
@@ -419,39 +419,39 @@
    "heim_kurz_api": "Freiburg",
    "auswaerts_kurz_api": "Hoffenheim",
    "anpfiff": "2026-12-05T15:30",
-   "lambda_heim": 2.148,
-   "lambda_auswaerts": 1.206,
-   "p_heimsieg": 0.5886,
-   "p_remis": 0.2041,
-   "p_auswaertssieg": 0.2073,
+   "lambda_heim": 2.274,
+   "lambda_auswaerts": 1.145,
+   "p_heimsieg": 0.6273,
+   "p_remis": 0.1926,
+   "p_auswaertssieg": 0.1801,
    "modelltipp": {
     "heim": 2,
     "auswaerts": 1,
     "text": "2:1",
-    "erwartete_punkte": 1.499
+    "erwartete_punkte": 1.575
    },
    "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "2:1",
-     "p": 0.0972
+     "p": 0.0969
     },
     {
      "ergebnis": "1:1",
-     "p": 0.0905
+     "p": 0.0853
     },
     {
      "ergebnis": "2:0",
-     "p": 0.0806
+     "p": 0.0847
     },
     {
      "ergebnis": "1:0",
-     "p": 0.0751
+     "p": 0.0745
     },
     {
      "ergebnis": "3:1",
-     "p": 0.0696
+     "p": 0.0735
     }
    ],
    "tabelle": {
@@ -508,12 +508,6 @@
     "auswaerts": [
      {
       "zeichen": "S",
-      "ort": "A",
-      "gegner": "Gladbach",
-      "ergebnis": "2:1"
-     },
-     {
-      "zeichen": "S",
       "ort": "H",
       "gegner": "Leverkusen",
       "ergebnis": "3:0"
@@ -535,6 +529,12 @@
       "ort": "A",
       "gegner": "Frankfurt",
       "ergebnis": "0:1"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "Augsburg",
+      "ergebnis": "0:4"
      }
     ]
    },
@@ -553,39 +553,39 @@
    "heim_kurz_api": "Augsburg",
    "auswaerts_kurz_api": "Köln",
    "anpfiff": "2026-12-05T15:30",
-   "lambda_heim": 2.018,
-   "lambda_auswaerts": 1.319,
-   "p_heimsieg": 0.5362,
-   "p_remis": 0.2153,
-   "p_auswaertssieg": 0.2485,
+   "lambda_heim": 2.127,
+   "lambda_auswaerts": 1.259,
+   "p_heimsieg": 0.5725,
+   "p_remis": 0.2066,
+   "p_auswaertssieg": 0.2209,
    "modelltipp": {
     "heim": 2,
     "auswaerts": 1,
     "text": "2:1",
-    "erwartete_punkte": 1.388
+    "erwartete_punkte": 1.463
    },
-   "zuversicht": "mittel",
+   "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "2:1",
-     "p": 0.0955
+     "p": 0.0964
     },
     {
      "ergebnis": "1:1",
-     "p": 0.0946
+     "p": 0.0906
     },
     {
      "ergebnis": "2:0",
-     "p": 0.0724
+     "p": 0.0765
     },
     {
      "ergebnis": "1:0",
-     "p": 0.0717
+     "p": 0.0719
     },
     {
      "ergebnis": "3:1",
-     "p": 0.0642
+     "p": 0.0683
     }
    ],
    "tabelle": {
@@ -609,12 +609,6 @@
    "form": {
     "heim": [
      {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Elversberg",
-      "ergebnis": "3:4"
-     },
-     {
       "zeichen": "U",
       "ort": "H",
       "gegner": "Union Berlin",
@@ -637,6 +631,12 @@
       "ort": "H",
       "gegner": "Mainz",
       "ergebnis": "3:1"
+     },
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "Hoffenheim",
+      "ergebnis": "4:0"
      }
     ],
     "auswaerts": [
@@ -688,15 +688,15 @@
    "auswaerts_kurz_api": "HSV",
    "anpfiff": "2026-12-05T15:30",
    "lambda_heim": 1.376,
-   "lambda_auswaerts": 1.086,
-   "p_heimsieg": 0.4348,
-   "p_remis": 0.2689,
-   "p_auswaertssieg": 0.2963,
+   "lambda_auswaerts": 1.09,
+   "p_heimsieg": 0.4341,
+   "p_remis": 0.2688,
+   "p_auswaertssieg": 0.2971,
    "modelltipp": {
     "heim": 1,
     "auswaerts": 0,
     "text": "1:0",
-    "erwartete_punkte": 1.217
+    "erwartete_punkte": 1.215
    },
    "zuversicht": "mittel",
    "tendenz_offen": false,
@@ -707,19 +707,19 @@
     },
     {
      "ergebnis": "1:0",
-     "p": 0.1173
+     "p": 0.1169
     },
     {
      "ergebnis": "0:1",
-     "p": 0.0926
+     "p": 0.0925
     },
     {
      "ergebnis": "2:1",
-     "p": 0.0877
+     "p": 0.0876
     },
     {
      "ergebnis": "0:0",
-     "p": 0.0852
+     "p": 0.0849
     }
    ],
    "tabelle": {
@@ -821,39 +821,39 @@
    "heim_kurz_api": "Frankfurt",
    "auswaerts_kurz_api": "Bremen",
    "anpfiff": "2026-12-05T18:30",
-   "lambda_heim": 2.117,
-   "lambda_auswaerts": 1.579,
-   "p_heimsieg": 0.5019,
-   "p_remis": 0.2092,
-   "p_auswaertssieg": 0.289,
+   "lambda_heim": 2.101,
+   "lambda_auswaerts": 1.594,
+   "p_heimsieg": 0.4955,
+   "p_remis": 0.21,
+   "p_auswaertssieg": 0.2945,
    "modelltipp": {
     "heim": 2,
     "auswaerts": 1,
     "text": "2:1",
-    "erwartete_punkte": 1.297
+    "erwartete_punkte": 1.283
    },
    "zuversicht": "mittel",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "2:1",
-     "p": 0.0878
+     "p": 0.0874
     },
     {
      "ergebnis": "1:1",
-     "p": 0.083
+     "p": 0.0832
     },
     {
      "ergebnis": "2:2",
-     "p": 0.0693
+     "p": 0.0697
     },
     {
      "ergebnis": "1:2",
-     "p": 0.0655
+     "p": 0.0663
     },
     {
      "ergebnis": "3:1",
-     "p": 0.062
+     "p": 0.0612
     }
    ],
    "tabelle": {
@@ -955,39 +955,39 @@
    "heim_kurz_api": "S04",
    "auswaerts_kurz_api": "Dortmund",
    "anpfiff": "2026-12-06T15:30",
-   "lambda_heim": 0.421,
-   "lambda_auswaerts": 1.432,
-   "p_heimsieg": 0.1076,
-   "p_remis": 0.2666,
-   "p_auswaertssieg": 0.6258,
+   "lambda_heim": 0.42,
+   "lambda_auswaerts": 1.44,
+   "p_heimsieg": 0.1065,
+   "p_remis": 0.2652,
+   "p_auswaertssieg": 0.6283,
    "modelltipp": {
     "heim": 0,
     "auswaerts": 1,
     "text": "0:1",
-    "erwartete_punkte": 1.775
+    "erwartete_punkte": 1.78
    },
    "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "0:1",
-     "p": 0.2244
+     "p": 0.2242
     },
     {
      "ergebnis": "0:2",
-     "p": 0.1606
+     "p": 0.1613
     },
     {
      "ergebnis": "0:0",
-     "p": 0.1568
+     "p": 0.1557
     },
     {
      "ergebnis": "1:1",
-     "p": 0.0946
+     "p": 0.0942
     },
     {
      "ergebnis": "0:3",
-     "p": 0.0766
+     "p": 0.0774
     }
    ],
    "tabelle": {
@@ -1001,11 +1001,11 @@
     },
     "auswaerts": {
      "platz": 1,
-     "punkte": 24,
-     "spiele": 10,
-     "tore": 17,
+     "punkte": 27,
+     "spiele": 11,
+     "tore": 18,
      "gegentore": 7,
-     "diff": 10
+     "diff": 11
     }
    },
    "form": {
@@ -1086,27 +1086,27 @@
    "heim_kurz_api": "Elversberg",
    "auswaerts_kurz_api": "Stuttgart",
    "anpfiff": "2026-12-06T17:30",
-   "lambda_heim": 1.745,
-   "lambda_auswaerts": 1.886,
-   "p_heimsieg": 0.3627,
-   "p_remis": 0.2179,
-   "p_auswaertssieg": 0.4195,
+   "lambda_heim": 1.751,
+   "lambda_auswaerts": 1.887,
+   "p_heimsieg": 0.3638,
+   "p_remis": 0.2176,
+   "p_auswaertssieg": 0.4186,
    "modelltipp": {
     "heim": 1,
     "auswaerts": 2,
     "text": "1:2",
-    "erwartete_punkte": 1.113
+    "erwartete_punkte": 1.11
    },
    "zuversicht": "niedrig",
    "tendenz_offen": true,
    "top_ergebnisse": [
     {
      "ergebnis": "1:1",
-     "p": 0.0872
+     "p": 0.0869
     },
     {
      "ergebnis": "1:2",
-     "p": 0.0822
+     "p": 0.082
     },
     {
      "ergebnis": "2:1",
@@ -1114,11 +1114,11 @@
     },
     {
      "ergebnis": "2:2",
-     "p": 0.0717
+     "p": 0.0718
     },
     {
      "ergebnis": "1:3",
-     "p": 0.0517
+     "p": 0.0516
     }
    ],
    "tabelle": {
