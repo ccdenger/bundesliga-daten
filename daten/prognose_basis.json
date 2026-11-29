@@ -1,5 +1,5 @@
 {
- "erstellt": "2026-11-29T16:58:39Z",
+ "erstellt": "2026-11-29T17:55:23Z",
  "saison": 2026,
  "spieltag": 12,
  "erster_anpfiff": "2026-12-04T20:30",
@@ -468,8 +468,8 @@
      "punkte": 12,
      "spiele": 11,
      "tore": 16,
-     "gegentore": 20,
-     "diff": -4
+     "gegentore": 22,
+     "diff": -6
     }
    },
    "form": {
@@ -593,9 +593,9 @@
      "platz": 8,
      "punkte": 15,
      "spiele": 11,
-     "tore": 25,
+     "tore": 27,
      "gegentore": 21,
-     "diff": 4
+     "diff": 6
     },
     "auswaerts": {
      "platz": 10,

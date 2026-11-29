@@ -10408,14 +10408,14 @@
    "tla": null,
    "wikidataId": "Q15755"
   },
-  "lastUpdateDateTime": "2026-11-29T17:53:12.35",
+  "lastUpdateDateTime": "2026-11-29T18:25:11.817",
   "matchIsFinished": false,
   "matchResults": [
    {
     "resultID": 131944,
     "resultName": "Halbzeit",
     "pointsTeam1": 0,
-    "pointsTeam2": 0,
+    "pointsTeam2": 4,
     "resultOrderID": 1,
     "resultTypeID": 1,
     "resultTypeKind": "HalfTime",
@@ -10425,7 +10425,7 @@
     "resultID": 131945,
     "resultName": "Endergebnis",
     "pointsTeam1": 0,
-    "pointsTeam2": 2,
+    "pointsTeam2": 4,
     "resultOrderID": 2,
     "resultTypeID": 2,
     "resultTypeKind": "After90Minutes",
@@ -10457,6 +10457,32 @@
     "isPenalty": false,
     "isOwnGoal": false,
     "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154251,
+    "scoreTeam1": 0,
+    "scoreTeam2": 3,
+    "matchMinute": 34,
+    "goalGetterID": 15612,
+    "goalGetterName": "M. Wolf ",
+    "scoringTeamId": 95,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154252,
+    "scoreTeam1": 0,
+    "scoreTeam2": 4,
+    "matchMinute": 45,
+    "goalGetterID": 28272,
+    "goalGetterName": "J. Bah",
+    "scoringTeamId": 95,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": true,
     "comment": null
    }
   ],
