@@ -10291,13 +10291,13 @@
    "tla": null,
    "wikidataId": null
   },
-  "lastUpdateDateTime": "2026-11-29T15:43:32.547",
+  "lastUpdateDateTime": "2026-11-29T16:44:00.49",
   "matchIsFinished": false,
   "matchResults": [
    {
     "resultID": 131926,
     "resultName": "Halbzeit",
-    "pointsTeam1": 0,
+    "pointsTeam1": 2,
     "pointsTeam2": 0,
     "resultOrderID": 1,
     "resultTypeID": 1,
@@ -10307,8 +10307,8 @@
    {
     "resultID": 131927,
     "resultName": "Endergebnis",
-    "pointsTeam1": 1,
-    "pointsTeam2": 0,
+    "pointsTeam1": 2,
+    "pointsTeam2": 1,
     "resultOrderID": 2,
     "resultTypeID": 2,
     "resultTypeKind": "After90Minutes",
@@ -10325,6 +10325,32 @@
     "goalGetterName": "I. Matanovic",
     "scoringTeamId": 112,
     "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154218,
+    "scoreTeam1": 2,
+    "scoreTeam2": 0,
+    "matchMinute": 43,
+    "goalGetterID": 18251,
+    "goalGetterName": "M. Eggestein",
+    "scoringTeamId": 112,
+    "isPenalty": true,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 154224,
+    "scoreTeam1": 2,
+    "scoreTeam2": 1,
+    "matchMinute": 53,
+    "goalGetterID": 18782,
+    "goalGetterName": "C. Nkunku",
+    "scoringTeamId": 1635,
+    "isPenalty": true,
     "isOwnGoal": false,
     "isOvertime": false,
     "comment": null
