@@ -11714,11 +11714,15 @@
    "tla": null,
    "wikidataId": "Q15789"
   },
-  "lastUpdateDateTime": "2026-11-05T13:14:57.033",
+  "lastUpdateDateTime": "2026-12-06T01:11:43.38",
   "matchIsFinished": false,
   "matchResults": [],
   "goals": [],
-  "location": null,
+  "location": {
+   "locationID": 1905,
+   "locationCity": "Sinsheim",
+   "locationStadium": "SNP Arena"
+  },
   "numberOfViewers": null
  },
  {
@@ -11991,11 +11995,15 @@
    "tla": null,
    "wikidataId": "Q41420"
   },
-  "lastUpdateDateTime": "2026-11-05T13:17:25.16",
+  "lastUpdateDateTime": "2026-12-06T01:12:09.837",
   "matchIsFinished": false,
   "matchResults": [],
   "goals": [],
-  "location": null,
+  "location": {
+   "locationID": 478,
+   "locationCity": "Leipzig",
+   "locationStadium": "Red Bull Arena"
+  },
   "numberOfViewers": null
  },
  {
