@@ -1,243 +1,348 @@
 {
- "erstellt": "2026-12-11T15:05:02Z",
+ "erstellt": "2026-12-12T07:43:45Z",
  "saison": 2026,
- "spieltag": 13,
- "erster_anpfiff": "2026-12-11T20:30",
+ "spieltag": 14,
+ "erster_anpfiff": "2026-12-18T20:30",
  "modell": {
-  "heimfaktor": 1.3929,
-  "torbasis": 1.2653,
-  "trainingsspiele": 414,
+  "heimfaktor": 1.3805,
+  "torbasis": 1.2856,
+  "trainingsspiele": 415,
   "vorsaison_gewicht": 0.3,
   "schrumpfung": 2.0,
   "punkteschema": "4 exakt / 3 Tordifferenz / 2 Tendenz"
  },
  "partien": [
   {
-   "heim": "HSV",
-   "auswaerts": "Schalke",
-   "heim_voll": "Hamburger SV",
-   "auswaerts_voll": "FC Schalke 04",
-   "heim_kurz_api": "HSV",
-   "auswaerts_kurz_api": "S04",
-   "anpfiff": "2026-12-11T20:30",
-   "lambda_heim": 1.265,
-   "lambda_auswaerts": 0.569,
-   "p_heimsieg": 0.5357,
-   "p_remis": 0.2971,
-   "p_auswaertssieg": 0.1671,
+   "heim": "Bayern",
+   "auswaerts": "Werder Bremen",
+   "heim_voll": "FC Bayern München",
+   "auswaerts_voll": "SV Werder Bremen",
+   "heim_kurz_api": "Bayern",
+   "auswaerts_kurz_api": "Bremen",
+   "anpfiff": "2026-12-18T20:30",
+   "lambda_heim": 3.571,
+   "lambda_auswaerts": 0.846,
+   "p_heimsieg": 0.8617,
+   "p_remis": 0.0883,
+   "p_auswaertssieg": 0.05,
    "modelltipp": {
-    "heim": 1,
+    "heim": 3,
     "auswaerts": 0,
-    "text": "1:0",
-    "erwartete_punkte": 1.558
+    "text": "3:0",
+    "erwartete_punkte": 1.981
    },
-   "zuversicht": "mittel",
+   "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
-     "ergebnis": "1:0",
-     "p": 0.2021
+     "ergebnis": "3:0",
+     "p": 0.0916
     },
     {
-     "ergebnis": "0:0",
-     "p": 0.1597
+     "ergebnis": "4:0",
+     "p": 0.0818
+    },
+    {
+     "ergebnis": "3:1",
+     "p": 0.0775
     },
     {
      "ergebnis": "2:0",
-     "p": 0.1279
+     "p": 0.0769
     },
     {
-     "ergebnis": "1:1",
-     "p": 0.115
-    },
-    {
-     "ergebnis": "0:1",
-     "p": 0.0909
+     "ergebnis": "4:1",
+     "p": 0.0692
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 11,
-     "punkte": 16,
+     "platz": 2,
+     "punkte": 26,
      "spiele": 12,
-     "tore": 12,
-     "gegentore": 25,
-     "diff": -13
+     "tore": 31,
+     "gegentore": 10,
+     "diff": 21
     },
     "auswaerts": {
-     "platz": 16,
-     "punkte": 7,
+     "platz": 6,
+     "punkte": 19,
      "spiele": 12,
-     "tore": 6,
+     "tore": 25,
      "gegentore": 20,
-     "diff": -14
+     "diff": 5
+    }
+   },
+   "form": {
+    "heim": [
+     {
+      "zeichen": "U",
+      "ort": "H",
+      "gegner": "Dortmund",
+      "ergebnis": "2:2"
+     },
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "Mainz",
+      "ergebnis": "2:1"
+     },
+     {
+      "zeichen": "U",
+      "ort": "H",
+      "gegner": "Köln",
+      "ergebnis": "1:1"
+     },
+     {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "HSV",
+      "ergebnis": "0:0"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Paderborn",
+      "ergebnis": "1:0"
+     }
+    ],
+    "auswaerts": [
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Hoffenheim",
+      "ergebnis": "2:0"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Stuttgart",
+      "ergebnis": "0:1"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "HSV",
+      "ergebnis": "4:0"
+     },
+     {
+      "zeichen": "U",
+      "ort": "H",
+      "gegner": "Gladbach",
+      "ergebnis": "3:3"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Frankfurt",
+      "ergebnis": "1:2"
+     }
+    ]
+   },
+   "heimbilanz": "4S 2U 0N, 22:5 Tore",
+   "auswaertsbilanz": "1S 2U 3N, 8:12 Tore",
+   "duelle_vorsaison": [
+    "2025-09-26 Bayern 4:0 Werder Bremen",
+    "2026-02-14 Werder Bremen 0:3 Bayern"
+   ]
+  },
+  {
+   "heim": "Leverkusen",
+   "auswaerts": "Frankfurt",
+   "heim_voll": "Bayer 04 Leverkusen",
+   "auswaerts_voll": "Eintracht Frankfurt",
+   "heim_kurz_api": "Leverkusen",
+   "auswaerts_kurz_api": "Frankfurt",
+   "anpfiff": "2026-12-19T15:30",
+   "lambda_heim": 2.936,
+   "lambda_auswaerts": 1.331,
+   "p_heimsieg": 0.701,
+   "p_remis": 0.1528,
+   "p_auswaertssieg": 0.1462,
+   "modelltipp": {
+    "heim": 2,
+    "auswaerts": 1,
+    "text": "2:1",
+    "erwartete_punkte": 1.673
+   },
+   "zuversicht": "hoch",
+   "tendenz_offen": false,
+   "top_ergebnisse": [
+    {
+     "ergebnis": "2:1",
+     "p": 0.0804
+    },
+    {
+     "ergebnis": "3:1",
+     "p": 0.0787
+    },
+    {
+     "ergebnis": "2:0",
+     "p": 0.0604
+    },
+    {
+     "ergebnis": "3:0",
+     "p": 0.0592
+    },
+    {
+     "ergebnis": "4:1",
+     "p": 0.0578
+    }
+   ],
+   "tabelle": {
+    "heim": {
+     "platz": 3,
+     "punkte": 25,
+     "spiele": 12,
+     "tore": 29,
+     "gegentore": 19,
+     "diff": 10
+    },
+    "auswaerts": {
+     "platz": 7,
+     "punkte": 19,
+     "spiele": 12,
+     "tore": 20,
+     "gegentore": 23,
+     "diff": -3
     }
    },
    "form": {
     "heim": [
      {
       "zeichen": "N",
+      "ort": "H",
+      "gegner": "Stuttgart",
+      "ergebnis": "2:4"
+     },
+     {
+      "zeichen": "S",
       "ort": "A",
-      "gegner": "Frankfurt",
-      "ergebnis": "1:3"
+      "gegner": "Köln",
+      "ergebnis": "2:1"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Paderborn",
+      "ergebnis": "4:0"
+     },
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "Dortmund",
+      "ergebnis": "2:1"
      },
      {
       "zeichen": "S",
       "ort": "H",
       "gegner": "Gladbach",
       "ergebnis": "3:1"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Werder Bremen",
-      "ergebnis": "0:4"
-     },
-     {
-      "zeichen": "U",
-      "ort": "H",
-      "gegner": "Bayern",
-      "ergebnis": "0:0"
-     },
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Union Berlin",
-      "ergebnis": "2:1"
      }
     ],
     "auswaerts": [
      {
-      "zeichen": "N",
+      "zeichen": "S",
       "ort": "H",
-      "gegner": "Leipzig",
-      "ergebnis": "0:2"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Hoffenheim",
-      "ergebnis": "1:2"
+      "gegner": "HSV",
+      "ergebnis": "3:1"
      },
      {
       "zeichen": "U",
-      "ort": "H",
-      "gegner": "Stuttgart",
-      "ergebnis": "0:0"
-     },
-     {
-      "zeichen": "N",
       "ort": "A",
       "gegner": "Paderborn",
-      "ergebnis": "1:8"
+      "ergebnis": "2:2"
      },
      {
-      "zeichen": "N",
+      "zeichen": "S",
       "ort": "H",
-      "gegner": "Dortmund",
-      "ergebnis": "0:1"
+      "gegner": "Hoffenheim",
+      "ergebnis": "1:0"
+     },
+     {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "Stuttgart",
+      "ergebnis": "2:2"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Werder Bremen",
+      "ergebnis": "2:1"
      }
     ]
    },
-   "heimbilanz": "3S 1U 1N, 6:7 Tore",
-   "auswaertsbilanz": "1S 1U 4N, 6:16 Tore",
-   "duelle_vorsaison": []
+   "heimbilanz": "5S 0U 1N, 17:6 Tore",
+   "auswaertsbilanz": "1S 3U 2N, 10:15 Tore",
+   "duelle_vorsaison": [
+    "2025-09-12 Leverkusen 3:1 Frankfurt",
+    "2026-01-31 Frankfurt 1:3 Leverkusen"
+   ]
   },
   {
-   "heim": "Dortmund",
-   "auswaerts": "Augsburg",
-   "heim_voll": "Borussia Dortmund",
-   "auswaerts_voll": "FC Augsburg",
-   "heim_kurz_api": "Dortmund",
-   "auswaerts_kurz_api": "Augsburg",
-   "anpfiff": "2026-12-12T15:30",
-   "lambda_heim": 2.124,
-   "lambda_auswaerts": 0.867,
-   "p_heimsieg": 0.6626,
-   "p_remis": 0.1952,
-   "p_auswaertssieg": 0.1422,
+   "heim": "Augsburg",
+   "auswaerts": "Paderborn",
+   "heim_voll": "FC Augsburg",
+   "auswaerts_voll": "SC Paderborn 07",
+   "heim_kurz_api": "Augsburg",
+   "auswaerts_kurz_api": "Paderborn",
+   "anpfiff": "2026-12-19T15:30",
+   "lambda_heim": 1.813,
+   "lambda_auswaerts": 1.228,
+   "p_heimsieg": 0.5111,
+   "p_remis": 0.2303,
+   "p_auswaertssieg": 0.2586,
    "modelltipp": {
-    "heim": 1,
-    "auswaerts": 0,
-    "text": "1:0",
-    "erwartete_punkte": 1.672
+    "heim": 2,
+    "auswaerts": 1,
+    "text": "2:1",
+    "erwartete_punkte": 1.345
    },
-   "zuversicht": "hoch",
+   "zuversicht": "mittel",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
-     "ergebnis": "2:0",
-     "p": 0.1133
-    },
-    {
-     "ergebnis": "1:0",
-     "p": 0.1067
+     "ergebnis": "1:1",
+     "p": 0.1064
     },
     {
      "ergebnis": "2:1",
-     "p": 0.0983
+     "p": 0.0965
     },
     {
-     "ergebnis": "1:1",
-     "p": 0.0925
+     "ergebnis": "1:0",
+     "p": 0.0867
     },
     {
-     "ergebnis": "3:0",
-     "p": 0.0802
+     "ergebnis": "2:0",
+     "p": 0.0786
+    },
+    {
+     "ergebnis": "1:2",
+     "p": 0.0653
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 1,
-     "punkte": 27,
-     "spiele": 12,
-     "tore": 19,
-     "gegentore": 9,
-     "diff": 10
-    },
-    "auswaerts": {
      "platz": 8,
      "punkte": 18,
      "spiele": 12,
      "tore": 29,
      "gegentore": 21,
      "diff": 8
+    },
+    "auswaerts": {
+     "platz": 14,
+     "punkte": 13,
+     "spiele": 12,
+     "tore": 16,
+     "gegentore": 17,
+     "diff": -1
     }
    },
    "form": {
     "heim": [
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "Bayern",
-      "ergebnis": "2:2"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Elversberg",
-      "ergebnis": "2:1"
-     },
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Gladbach",
-      "ergebnis": "1:0"
-     },
-     {
-      "zeichen": "N",
-      "ort": "H",
-      "gegner": "Leverkusen",
-      "ergebnis": "1:2"
-     },
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Schalke",
-      "ergebnis": "1:0"
-     }
-    ],
-    "auswaerts": [
      {
       "zeichen": "N",
       "ort": "H",
@@ -268,346 +373,8 @@
       "gegner": "Köln",
       "ergebnis": "2:0"
      }
-    ]
-   },
-   "heimbilanz": "4S 1U 1N, 11:5 Tore",
-   "auswaertsbilanz": "2S 0U 3N, 15:13 Tore",
-   "duelle_vorsaison": [
-    "2025-10-31 Augsburg 0:1 Dortmund",
-    "2026-03-14 Dortmund 2:0 Augsburg"
-   ]
-  },
-  {
-   "heim": "Stuttgart",
-   "auswaerts": "Union Berlin",
-   "heim_voll": "VfB Stuttgart",
-   "auswaerts_voll": "1. FC Union Berlin",
-   "heim_kurz_api": "Stuttgart",
-   "auswaerts_kurz_api": "Union Berlin",
-   "anpfiff": "2026-12-12T15:30",
-   "lambda_heim": 2.625,
-   "lambda_auswaerts": 0.899,
-   "p_heimsieg": 0.742,
-   "p_remis": 0.1528,
-   "p_auswaertssieg": 0.1052,
-   "modelltipp": {
-    "heim": 2,
-    "auswaerts": 0,
-    "text": "2:0",
-    "erwartete_punkte": 1.792
-   },
-   "zuversicht": "hoch",
-   "tendenz_offen": false,
-   "top_ergebnisse": [
-    {
-     "ergebnis": "2:0",
-     "p": 0.1016
-    },
-    {
-     "ergebnis": "2:1",
-     "p": 0.0913
-    },
-    {
-     "ergebnis": "3:0",
-     "p": 0.0889
-    },
-    {
-     "ergebnis": "3:1",
-     "p": 0.0799
-    },
-    {
-     "ergebnis": "1:0",
-     "p": 0.0774
-    }
-   ],
-   "tabelle": {
-    "heim": {
-     "platz": 12,
-     "punkte": 14,
-     "spiele": 12,
-     "tore": 19,
-     "gegentore": 22,
-     "diff": -3
-    },
-    "auswaerts": {
-     "platz": 17,
-     "punkte": 7,
-     "spiele": 12,
-     "tore": 10,
-     "gegentore": 30,
-     "diff": -20
-    }
-   },
-   "form": {
-    "heim": [
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Leverkusen",
-      "ergebnis": "4:2"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Werder Bremen",
-      "ergebnis": "1:0"
-     },
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "Schalke",
-      "ergebnis": "0:0"
-     },
-     {
-      "zeichen": "U",
-      "ort": "H",
-      "gegner": "Frankfurt",
-      "ergebnis": "2:2"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Elversberg",
-      "ergebnis": "2:5"
-     }
     ],
     "auswaerts": [
-     {
-      "zeichen": "U",
-      "ort": "H",
-      "gegner": "Köln",
-      "ergebnis": "1:1"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Freiburg",
-      "ergebnis": "0:2"
-     },
-     {
-      "zeichen": "N",
-      "ort": "H",
-      "gegner": "Leipzig",
-      "ergebnis": "1:5"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Mainz",
-      "ergebnis": "1:2"
-     },
-     {
-      "zeichen": "N",
-      "ort": "H",
-      "gegner": "HSV",
-      "ergebnis": "1:2"
-     }
-    ]
-   },
-   "heimbilanz": "2S 1U 2N, 9:7 Tore",
-   "auswaertsbilanz": "0S 1U 4N, 2:16 Tore",
-   "duelle_vorsaison": [
-    "2025-08-23 Union Berlin 2:1 Stuttgart",
-    "2026-01-18 Stuttgart 1:1 Union Berlin"
-   ]
-  },
-  {
-   "heim": "Köln",
-   "auswaerts": "Leipzig",
-   "heim_voll": "1. FC Köln",
-   "auswaerts_voll": "RB Leipzig",
-   "heim_kurz_api": "Köln",
-   "auswaerts_kurz_api": "Leipzig",
-   "anpfiff": "2026-12-12T15:30",
-   "lambda_heim": 1.435,
-   "lambda_auswaerts": 1.889,
-   "p_heimsieg": 0.2937,
-   "p_remis": 0.2235,
-   "p_auswaertssieg": 0.4828,
-   "modelltipp": {
-    "heim": 1,
-    "auswaerts": 2,
-    "text": "1:2",
-    "erwartete_punkte": 1.27
-   },
-   "zuversicht": "mittel",
-   "tendenz_offen": false,
-   "top_ergebnisse": [
-    {
-     "ergebnis": "1:1",
-     "p": 0.0976
-    },
-    {
-     "ergebnis": "1:2",
-     "p": 0.0922
-    },
-    {
-     "ergebnis": "2:1",
-     "p": 0.07
-    },
-    {
-     "ergebnis": "0:1",
-     "p": 0.068
-    },
-    {
-     "ergebnis": "2:2",
-     "p": 0.0661
-    }
-   ],
-   "tabelle": {
-    "heim": {
-     "platz": 13,
-     "punkte": 13,
-     "spiele": 12,
-     "tore": 16,
-     "gegentore": 17,
-     "diff": -1
-    },
-    "auswaerts": {
-     "platz": 5,
-     "punkte": 22,
-     "spiele": 12,
-     "tore": 35,
-     "gegentore": 19,
-     "diff": 16
-    }
-   },
-   "form": {
-    "heim": [
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "Union Berlin",
-      "ergebnis": "1:1"
-     },
-     {
-      "zeichen": "N",
-      "ort": "H",
-      "gegner": "Leverkusen",
-      "ergebnis": "1:2"
-     },
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "Bayern",
-      "ergebnis": "1:1"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Elversberg",
-      "ergebnis": "5:0"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Augsburg",
-      "ergebnis": "0:2"
-     }
-    ],
-    "auswaerts": [
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Schalke",
-      "ergebnis": "2:0"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Augsburg",
-      "ergebnis": "5:2"
-     },
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Union Berlin",
-      "ergebnis": "5:1"
-     },
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "Freiburg",
-      "ergebnis": "2:2"
-     },
-     {
-      "zeichen": "N",
-      "ort": "H",
-      "gegner": "Mainz",
-      "ergebnis": "1:3"
-     }
-    ]
-   },
-   "heimbilanz": "3S 2U 1N, 12:6 Tore",
-   "auswaertsbilanz": "2S 1U 3N, 11:14 Tore",
-   "duelle_vorsaison": [
-    "2025-09-20 Leipzig 3:1 Köln",
-    "2026-02-08 Köln 1:2 Leipzig"
-   ]
-  },
-  {
-   "heim": "Paderborn",
-   "auswaerts": "Elversberg",
-   "heim_voll": "SC Paderborn 07",
-   "auswaerts_voll": "SV 07 Elversberg",
-   "heim_kurz_api": "Paderborn",
-   "auswaerts_kurz_api": "Elversberg",
-   "anpfiff": "2026-12-12T15:30",
-   "lambda_heim": 2.058,
-   "lambda_auswaerts": 1.339,
-   "p_heimsieg": 0.5403,
-   "p_remis": 0.2126,
-   "p_auswaertssieg": 0.2472,
-   "modelltipp": {
-    "heim": 2,
-    "auswaerts": 1,
-    "text": "2:1",
-    "erwartete_punkte": 1.394
-   },
-   "zuversicht": "mittel",
-   "tendenz_offen": false,
-   "top_ergebnisse": [
-    {
-     "ergebnis": "2:1",
-     "p": 0.0949
-    },
-    {
-     "ergebnis": "1:1",
-     "p": 0.0923
-    },
-    {
-     "ergebnis": "2:0",
-     "p": 0.0709
-    },
-    {
-     "ergebnis": "1:0",
-     "p": 0.0689
-    },
-    {
-     "ergebnis": "3:1",
-     "p": 0.0651
-    }
-   ],
-   "tabelle": {
-    "heim": {
-     "platz": 14,
-     "punkte": 13,
-     "spiele": 12,
-     "tore": 16,
-     "gegentore": 17,
-     "diff": -1
-    },
-    "auswaerts": {
-     "platz": 10,
-     "punkte": 16,
-     "spiele": 12,
-     "tore": 22,
-     "gegentore": 26,
-     "diff": -4
-    }
-   },
-   "form": {
-    "heim": [
      {
       "zeichen": "U",
       "ort": "A",
@@ -638,219 +405,53 @@
       "gegner": "Bayern",
       "ergebnis": "0:1"
      }
-    ],
-    "auswaerts": [
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Mainz",
-      "ergebnis": "4:1"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Dortmund",
-      "ergebnis": "1:2"
-     },
-     {
-      "zeichen": "N",
-      "ort": "H",
-      "gegner": "Freiburg",
-      "ergebnis": "0:1"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Köln",
-      "ergebnis": "0:5"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Stuttgart",
-      "ergebnis": "5:2"
-     }
     ]
    },
-   "heimbilanz": "3S 1U 2N, 14:7 Tore",
-   "auswaertsbilanz": "1S 1U 4N, 5:15 Tore",
+   "heimbilanz": "3S 3U 1N, 14:8 Tore",
+   "auswaertsbilanz": "0S 3U 3N, 2:10 Tore",
    "duelle_vorsaison": []
   },
   {
-   "heim": "Gladbach",
-   "auswaerts": "Frankfurt",
-   "heim_voll": "Borussia Mönchengladbach",
-   "auswaerts_voll": "Eintracht Frankfurt",
-   "heim_kurz_api": "Gladbach",
-   "auswaerts_kurz_api": "Frankfurt",
-   "anpfiff": "2026-12-12T18:30",
-   "lambda_heim": 1.828,
-   "lambda_auswaerts": 1.806,
-   "p_heimsieg": 0.3953,
-   "p_remis": 0.2182,
-   "p_auswaertssieg": 0.3865,
+   "heim": "Mainz",
+   "auswaerts": "Köln",
+   "heim_voll": "1. FSV Mainz 05",
+   "auswaerts_voll": "1. FC Köln",
+   "heim_kurz_api": "Mainz",
+   "auswaerts_kurz_api": "Köln",
+   "anpfiff": "2026-12-19T15:30",
+   "lambda_heim": 1.845,
+   "lambda_auswaerts": 1.216,
+   "p_heimsieg": 0.5211,
+   "p_remis": 0.2279,
+   "p_auswaertssieg": 0.2511,
    "modelltipp": {
     "heim": 2,
     "auswaerts": 1,
     "text": "2:1",
-    "erwartete_punkte": 1.056
+    "erwartete_punkte": 1.366
    },
-   "zuversicht": "niedrig",
-   "tendenz_offen": true,
+   "zuversicht": "mittel",
+   "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "1:1",
-     "p": 0.0872
+     "p": 0.1051
     },
     {
      "ergebnis": "2:1",
+     "p": 0.0969
+    },
+    {
+     "ergebnis": "1:0",
+     "p": 0.0864
+    },
+    {
+     "ergebnis": "2:0",
      "p": 0.0797
     },
     {
      "ergebnis": "1:2",
-     "p": 0.0787
-    },
-    {
-     "ergebnis": "2:2",
-     "p": 0.072
-    },
-    {
-     "ergebnis": "3:1",
-     "p": 0.0486
-    }
-   ],
-   "tabelle": {
-    "heim": {
-     "platz": 18,
-     "punkte": 5,
-     "spiele": 12,
-     "tore": 16,
-     "gegentore": 32,
-     "diff": -16
-    },
-    "auswaerts": {
-     "platz": 7,
-     "punkte": 19,
-     "spiele": 12,
-     "tore": 20,
-     "gegentore": 23,
-     "diff": -3
-    }
-   },
-   "form": {
-    "heim": [
-     {
-      "zeichen": "U",
-      "ort": "H",
-      "gegner": "Paderborn",
-      "ergebnis": "0:0"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "HSV",
-      "ergebnis": "1:3"
-     },
-     {
-      "zeichen": "N",
-      "ort": "H",
-      "gegner": "Dortmund",
-      "ergebnis": "0:1"
-     },
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "Werder Bremen",
-      "ergebnis": "3:3"
-     },
-     {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Leverkusen",
-      "ergebnis": "1:3"
-     }
-    ],
-    "auswaerts": [
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "HSV",
-      "ergebnis": "3:1"
-     },
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "Paderborn",
-      "ergebnis": "2:2"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Hoffenheim",
-      "ergebnis": "1:0"
-     },
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "Stuttgart",
-      "ergebnis": "2:2"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Werder Bremen",
-      "ergebnis": "2:1"
-     }
-    ]
-   },
-   "heimbilanz": "0S 1U 4N, 7:11 Tore",
-   "auswaertsbilanz": "1S 3U 2N, 10:15 Tore",
-   "duelle_vorsaison": [
-    "2025-09-27 Gladbach 4:6 Frankfurt",
-    "2026-02-14 Frankfurt 3:0 Gladbach"
-   ]
-  },
-  {
-   "heim": "Mainz",
-   "auswaerts": "Freiburg",
-   "heim_voll": "1. FSV Mainz 05",
-   "auswaerts_voll": "SC Freiburg",
-   "heim_kurz_api": "Mainz",
-   "auswaerts_kurz_api": "Freiburg",
-   "anpfiff": "2026-12-13T15:30",
-   "lambda_heim": 1.579,
-   "lambda_auswaerts": 1.535,
-   "p_heimsieg": 0.3905,
-   "p_remis": 0.2379,
-   "p_auswaertssieg": 0.3717,
-   "modelltipp": {
-    "heim": 2,
-    "auswaerts": 1,
-    "text": "2:1",
-    "erwartete_punkte": 1.063
-   },
-   "zuversicht": "niedrig",
-   "tendenz_offen": true,
-   "top_ergebnisse": [
-    {
-     "ergebnis": "1:1",
-     "p": 0.1077
-    },
-    {
-     "ergebnis": "2:1",
-     "p": 0.085
-    },
-    {
-     "ergebnis": "1:2",
-     "p": 0.0827
-    },
-    {
-     "ergebnis": "1:0",
-     "p": 0.0701
-    },
-    {
-     "ergebnis": "0:1",
-     "p": 0.0682
+     "p": 0.0639
     }
    ],
    "tabelle": {
@@ -863,12 +464,12 @@
      "diff": 0
     },
     "auswaerts": {
-     "platz": 4,
-     "punkte": 24,
+     "platz": 13,
+     "punkte": 13,
      "spiele": 12,
-     "tore": 24,
-     "gegentore": 13,
-     "diff": 11
+     "tore": 16,
+     "gegentore": 17,
+     "diff": -1
     }
    },
    "form": {
@@ -906,6 +507,373 @@
     ],
     "auswaerts": [
      {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "Union Berlin",
+      "ergebnis": "1:1"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "Leverkusen",
+      "ergebnis": "1:2"
+     },
+     {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "Bayern",
+      "ergebnis": "1:1"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Elversberg",
+      "ergebnis": "5:0"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Augsburg",
+      "ergebnis": "0:2"
+     }
+    ]
+   },
+   "heimbilanz": "1S 1U 4N, 9:13 Tore",
+   "auswaertsbilanz": "0S 2U 4N, 4:11 Tore",
+   "duelle_vorsaison": [
+    "2025-08-24 Mainz 0:1 Köln",
+    "2026-01-17 Köln 2:1 Mainz"
+   ]
+  },
+  {
+   "heim": "Elversberg",
+   "auswaerts": "HSV",
+   "heim_voll": "SV 07 Elversberg",
+   "auswaerts_voll": "Hamburger SV",
+   "heim_kurz_api": "Elversberg",
+   "auswaerts_kurz_api": "HSV",
+   "anpfiff": "2026-12-19T15:30",
+   "lambda_heim": 2.513,
+   "lambda_auswaerts": 1.188,
+   "p_heimsieg": 0.6616,
+   "p_remis": 0.1758,
+   "p_auswaertssieg": 0.1626,
+   "modelltipp": {
+    "heim": 2,
+    "auswaerts": 1,
+    "text": "2:1",
+    "erwartete_punkte": 1.629
+   },
+   "zuversicht": "hoch",
+   "tendenz_offen": false,
+   "top_ergebnisse": [
+    {
+     "ergebnis": "2:1",
+     "p": 0.0926
+    },
+    {
+     "ergebnis": "2:0",
+     "p": 0.078
+    },
+    {
+     "ergebnis": "3:1",
+     "p": 0.0776
+    },
+    {
+     "ergebnis": "1:1",
+     "p": 0.0737
+    },
+    {
+     "ergebnis": "3:0",
+     "p": 0.0653
+    }
+   ],
+   "tabelle": {
+    "heim": {
+     "platz": 10,
+     "punkte": 16,
+     "spiele": 12,
+     "tore": 22,
+     "gegentore": 26,
+     "diff": -4
+    },
+    "auswaerts": {
+     "platz": 11,
+     "punkte": 16,
+     "spiele": 13,
+     "tore": 13,
+     "gegentore": 28,
+     "diff": -15
+    }
+   },
+   "form": {
+    "heim": [
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Mainz",
+      "ergebnis": "4:1"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Dortmund",
+      "ergebnis": "1:2"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "Freiburg",
+      "ergebnis": "0:1"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Köln",
+      "ergebnis": "0:5"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Stuttgart",
+      "ergebnis": "5:2"
+     }
+    ],
+    "auswaerts": [
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Gladbach",
+      "ergebnis": "3:1"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Werder Bremen",
+      "ergebnis": "0:4"
+     },
+     {
+      "zeichen": "U",
+      "ort": "H",
+      "gegner": "Bayern",
+      "ergebnis": "0:0"
+     },
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "Union Berlin",
+      "ergebnis": "2:1"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "Schalke",
+      "ergebnis": "1:3"
+     }
+    ]
+   },
+   "heimbilanz": "4S 0U 2N, 17:11 Tore",
+   "auswaertsbilanz": "2S 0U 5N, 6:18 Tore",
+   "duelle_vorsaison": []
+  },
+  {
+   "heim": "Leipzig",
+   "auswaerts": "Dortmund",
+   "heim_voll": "RB Leipzig",
+   "auswaerts_voll": "Borussia Dortmund",
+   "heim_kurz_api": "Leipzig",
+   "auswaerts_kurz_api": "Dortmund",
+   "anpfiff": "2026-12-19T18:30",
+   "lambda_heim": 1.495,
+   "lambda_auswaerts": 1.321,
+   "p_heimsieg": 0.4136,
+   "p_remis": 0.2509,
+   "p_auswaertssieg": 0.3355,
+   "modelltipp": {
+    "heim": 1,
+    "auswaerts": 0,
+    "text": "1:0",
+    "erwartete_punkte": 1.129
+   },
+   "zuversicht": "niedrig",
+   "tendenz_offen": true,
+   "top_ergebnisse": [
+    {
+     "ergebnis": "1:1",
+     "p": 0.1182
+    },
+    {
+     "ergebnis": "1:0",
+     "p": 0.0894
+    },
+    {
+     "ergebnis": "2:1",
+     "p": 0.0883
+    },
+    {
+     "ergebnis": "0:1",
+     "p": 0.0791
+    },
+    {
+     "ergebnis": "1:2",
+     "p": 0.0781
+    }
+   ],
+   "tabelle": {
+    "heim": {
+     "platz": 5,
+     "punkte": 22,
+     "spiele": 12,
+     "tore": 35,
+     "gegentore": 19,
+     "diff": 16
+    },
+    "auswaerts": {
+     "platz": 1,
+     "punkte": 27,
+     "spiele": 12,
+     "tore": 19,
+     "gegentore": 9,
+     "diff": 10
+    }
+   },
+   "form": {
+    "heim": [
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "Schalke",
+      "ergebnis": "2:0"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Augsburg",
+      "ergebnis": "5:2"
+     },
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "Union Berlin",
+      "ergebnis": "5:1"
+     },
+     {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "Freiburg",
+      "ergebnis": "2:2"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "Mainz",
+      "ergebnis": "1:3"
+     }
+    ],
+    "auswaerts": [
+     {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "Bayern",
+      "ergebnis": "2:2"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Elversberg",
+      "ergebnis": "2:1"
+     },
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "Gladbach",
+      "ergebnis": "1:0"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "Leverkusen",
+      "ergebnis": "1:2"
+     },
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "Schalke",
+      "ergebnis": "1:0"
+     }
+    ]
+   },
+   "heimbilanz": "5S 0U 1N, 24:5 Tore",
+   "auswaertsbilanz": "4S 2U 0N, 8:4 Tore",
+   "duelle_vorsaison": [
+    "2025-10-04 Dortmund 1:1 Leipzig",
+    "2026-02-21 Leipzig 2:2 Dortmund"
+   ]
+  },
+  {
+   "heim": "Freiburg",
+   "auswaerts": "Stuttgart",
+   "heim_voll": "SC Freiburg",
+   "auswaerts_voll": "VfB Stuttgart",
+   "heim_kurz_api": "Freiburg",
+   "auswaerts_kurz_api": "Stuttgart",
+   "anpfiff": "2026-12-20T15:30",
+   "lambda_heim": 1.948,
+   "lambda_auswaerts": 1.261,
+   "p_heimsieg": 0.5339,
+   "p_remis": 0.2201,
+   "p_auswaertssieg": 0.246,
+   "modelltipp": {
+    "heim": 2,
+    "auswaerts": 1,
+    "text": "2:1",
+    "erwartete_punkte": 1.388
+   },
+   "zuversicht": "mittel",
+   "tendenz_offen": false,
+   "top_ergebnisse": [
+    {
+     "ergebnis": "1:1",
+     "p": 0.0993
+    },
+    {
+     "ergebnis": "2:1",
+     "p": 0.0967
+    },
+    {
+     "ergebnis": "1:0",
+     "p": 0.0787
+    },
+    {
+     "ergebnis": "2:0",
+     "p": 0.0767
+    },
+    {
+     "ergebnis": "3:1",
+     "p": 0.0627
+    }
+   ],
+   "tabelle": {
+    "heim": {
+     "platz": 4,
+     "punkte": 24,
+     "spiele": 12,
+     "tore": 24,
+     "gegentore": 13,
+     "diff": 11
+    },
+    "auswaerts": {
+     "platz": 12,
+     "punkte": 14,
+     "spiele": 12,
+     "tore": 19,
+     "gegentore": 22,
+     "diff": -3
+    }
+   },
+   "form": {
+    "heim": [
+     {
       "zeichen": "S",
       "ort": "A",
       "gegner": "Augsburg",
@@ -935,78 +903,142 @@
       "gegner": "Hoffenheim",
       "ergebnis": "1:1"
      }
+    ],
+    "auswaerts": [
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "Leverkusen",
+      "ergebnis": "4:2"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Werder Bremen",
+      "ergebnis": "1:0"
+     },
+     {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "Schalke",
+      "ergebnis": "0:0"
+     },
+     {
+      "zeichen": "U",
+      "ort": "H",
+      "gegner": "Frankfurt",
+      "ergebnis": "2:2"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Elversberg",
+      "ergebnis": "2:5"
+     }
     ]
    },
-   "heimbilanz": "1S 1U 4N, 9:13 Tore",
-   "auswaertsbilanz": "3S 1U 1N, 7:5 Tore",
+   "heimbilanz": "4S 2U 1N, 17:8 Tore",
+   "auswaertsbilanz": "2S 1U 4N, 10:15 Tore",
    "duelle_vorsaison": [
-    "2025-11-30 Freiburg 4:0 Mainz",
-    "2026-04-12 Mainz 0:1 Freiburg"
+    "2025-09-13 Freiburg 3:1 Stuttgart",
+    "2026-02-01 Stuttgart 1:0 Freiburg"
    ]
   },
   {
-   "heim": "Hoffenheim",
-   "auswaerts": "Bayern",
-   "heim_voll": "TSG Hoffenheim",
-   "auswaerts_voll": "FC Bayern München",
-   "heim_kurz_api": "Hoffenheim",
-   "auswaerts_kurz_api": "Bayern",
-   "anpfiff": "2026-12-13T17:30",
-   "lambda_heim": 1.214,
-   "lambda_auswaerts": 2.703,
-   "p_heimsieg": 0.1487,
-   "p_remis": 0.1632,
-   "p_auswaertssieg": 0.6881,
+   "heim": "Union Berlin",
+   "auswaerts": "Hoffenheim",
+   "heim_voll": "1. FC Union Berlin",
+   "auswaerts_voll": "TSG Hoffenheim",
+   "heim_kurz_api": "Union Berlin",
+   "auswaerts_kurz_api": "Hoffenheim",
+   "anpfiff": "2026-12-20T17:30",
+   "lambda_heim": 1.364,
+   "lambda_auswaerts": 1.712,
+   "p_heimsieg": 0.3069,
+   "p_remis": 0.2358,
+   "p_auswaertssieg": 0.4574,
    "modelltipp": {
     "heim": 1,
     "auswaerts": 2,
     "text": "1:2",
-    "erwartete_punkte": 1.668
+    "erwartete_punkte": 1.222
    },
-   "zuversicht": "hoch",
+   "zuversicht": "mittel",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
-     "ergebnis": "1:2",
-     "p": 0.0882
+     "ergebnis": "1:1",
+     "p": 0.1077
     },
     {
-     "ergebnis": "1:3",
-     "p": 0.0795
+     "ergebnis": "1:2",
+     "p": 0.0922
+    },
+    {
+     "ergebnis": "0:1",
+     "p": 0.079
+    },
+    {
+     "ergebnis": "2:1",
+     "p": 0.0735
     },
     {
      "ergebnis": "0:2",
-     "p": 0.0727
-    },
-    {
-     "ergebnis": "0:3",
-     "p": 0.0655
-    },
-    {
-     "ergebnis": "1:1",
-     "p": 0.0653
+     "p": 0.0676
     }
    ],
    "tabelle": {
     "heim": {
+     "platz": 17,
+     "punkte": 7,
+     "spiele": 12,
+     "tore": 10,
+     "gegentore": 30,
+     "diff": -20
+    },
+    "auswaerts": {
      "platz": 15,
      "punkte": 13,
      "spiele": 12,
      "tore": 17,
      "gegentore": 23,
      "diff": -6
-    },
-    "auswaerts": {
-     "platz": 2,
-     "punkte": 26,
-     "spiele": 12,
-     "tore": 31,
-     "gegentore": 10,
-     "diff": 21
     }
    },
    "form": {
     "heim": [
+     {
+      "zeichen": "U",
+      "ort": "H",
+      "gegner": "Köln",
+      "ergebnis": "1:1"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Freiburg",
+      "ergebnis": "0:2"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "Leipzig",
+      "ergebnis": "1:5"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Mainz",
+      "ergebnis": "1:2"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "HSV",
+      "ergebnis": "1:2"
+     }
+    ],
+    "auswaerts": [
      {
       "zeichen": "N",
       "ort": "A",
@@ -1037,180 +1069,145 @@
       "gegner": "Freiburg",
       "ergebnis": "1:1"
      }
-    ],
-    "auswaerts": [
-     {
-      "zeichen": "U",
-      "ort": "H",
-      "gegner": "Dortmund",
-      "ergebnis": "2:2"
-     },
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Mainz",
-      "ergebnis": "2:1"
-     },
-     {
-      "zeichen": "U",
-      "ort": "H",
-      "gegner": "Köln",
-      "ergebnis": "1:1"
-     },
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "HSV",
-      "ergebnis": "0:0"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Paderborn",
-      "ergebnis": "1:0"
-     }
     ]
    },
-   "heimbilanz": "3S 0U 3N, 11:12 Tore",
-   "auswaertsbilanz": "3S 3U 0N, 9:5 Tore",
+   "heimbilanz": "1S 3U 3N, 8:14 Tore",
+   "auswaertsbilanz": "1S 1U 4N, 6:11 Tore",
    "duelle_vorsaison": [
-    "2025-09-20 Hoffenheim 1:4 Bayern",
-    "2026-02-08 Bayern 5:1 Hoffenheim"
+    "2025-09-13 Union Berlin 2:4 Hoffenheim",
+    "2026-01-31 Hoffenheim 3:1 Union Berlin"
    ]
   },
   {
-   "heim": "Werder Bremen",
-   "auswaerts": "Leverkusen",
-   "heim_voll": "SV Werder Bremen",
-   "auswaerts_voll": "Bayer 04 Leverkusen",
-   "heim_kurz_api": "Bremen",
-   "auswaerts_kurz_api": "Leverkusen",
-   "anpfiff": "2026-12-13T19:30",
-   "lambda_heim": 1.726,
-   "lambda_auswaerts": 1.879,
-   "p_heimsieg": 0.3599,
-   "p_remis": 0.2186,
-   "p_auswaertssieg": 0.4215,
+   "heim": "Schalke",
+   "auswaerts": "Gladbach",
+   "heim_voll": "FC Schalke 04",
+   "auswaerts_voll": "Borussia Mönchengladbach",
+   "heim_kurz_api": "S04",
+   "auswaerts_kurz_api": "Gladbach",
+   "anpfiff": "2026-12-20T19:30",
+   "lambda_heim": 1.177,
+   "lambda_auswaerts": 1.075,
+   "p_heimsieg": 0.382,
+   "p_remis": 0.2868,
+   "p_auswaertssieg": 0.3312,
    "modelltipp": {
     "heim": 1,
-    "auswaerts": 2,
-    "text": "1:2",
-    "erwartete_punkte": 1.119
+    "auswaerts": 0,
+    "text": "1:0",
+    "erwartete_punkte": 1.108
    },
-   "zuversicht": "mittel",
+   "zuversicht": "niedrig",
    "tendenz_offen": true,
    "top_ergebnisse": [
     {
      "ergebnis": "1:1",
-     "p": 0.0882
+     "p": 0.1331
     },
     {
-     "ergebnis": "1:2",
-     "p": 0.0828
+     "ergebnis": "1:0",
+     "p": 0.1238
+    },
+    {
+     "ergebnis": "0:1",
+     "p": 0.1131
+    },
+    {
+     "ergebnis": "0:0",
+     "p": 0.1052
     },
     {
      "ergebnis": "2:1",
-     "p": 0.0761
-    },
-    {
-     "ergebnis": "2:2",
-     "p": 0.0715
-    },
-    {
-     "ergebnis": "1:3",
-     "p": 0.0519
+     "p": 0.0783
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 6,
-     "punkte": 19,
-     "spiele": 12,
-     "tore": 25,
-     "gegentore": 20,
-     "diff": 5
+     "platz": 16,
+     "punkte": 10,
+     "spiele": 13,
+     "tore": 9,
+     "gegentore": 21,
+     "diff": -12
     },
     "auswaerts": {
-     "platz": 3,
-     "punkte": 25,
+     "platz": 18,
+     "punkte": 5,
      "spiele": 12,
-     "tore": 29,
-     "gegentore": 19,
-     "diff": 10
+     "tore": 16,
+     "gegentore": 32,
+     "diff": -16
     }
    },
    "form": {
     "heim": [
      {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Hoffenheim",
-      "ergebnis": "2:0"
-     },
-     {
       "zeichen": "N",
       "ort": "A",
-      "gegner": "Stuttgart",
-      "ergebnis": "0:1"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "HSV",
-      "ergebnis": "4:0"
+      "gegner": "Hoffenheim",
+      "ergebnis": "1:2"
      },
      {
       "zeichen": "U",
       "ort": "H",
-      "gegner": "Gladbach",
+      "gegner": "Stuttgart",
+      "ergebnis": "0:0"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Paderborn",
+      "ergebnis": "1:8"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "Dortmund",
+      "ergebnis": "0:1"
+     },
+     {
+      "zeichen": "S",
+      "ort": "A",
+      "gegner": "HSV",
+      "ergebnis": "3:1"
+     }
+    ],
+    "auswaerts": [
+     {
+      "zeichen": "U",
+      "ort": "H",
+      "gegner": "Paderborn",
+      "ergebnis": "0:0"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "HSV",
+      "ergebnis": "1:3"
+     },
+     {
+      "zeichen": "N",
+      "ort": "H",
+      "gegner": "Dortmund",
+      "ergebnis": "0:1"
+     },
+     {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "Werder Bremen",
       "ergebnis": "3:3"
      },
      {
       "zeichen": "N",
       "ort": "A",
-      "gegner": "Frankfurt",
-      "ergebnis": "1:2"
-     }
-    ],
-    "auswaerts": [
-     {
-      "zeichen": "N",
-      "ort": "H",
-      "gegner": "Stuttgart",
-      "ergebnis": "2:4"
-     },
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Köln",
-      "ergebnis": "2:1"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Paderborn",
-      "ergebnis": "4:0"
-     },
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Dortmund",
-      "ergebnis": "2:1"
-     },
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Gladbach",
-      "ergebnis": "3:1"
+      "gegner": "Leverkusen",
+      "ergebnis": "1:3"
      }
     ]
    },
-   "heimbilanz": "4S 2U 0N, 17:8 Tore",
-   "auswaertsbilanz": "3S 1U 2N, 12:13 Tore",
-   "duelle_vorsaison": [
-    "2025-08-30 Werder Bremen 3:3 Leverkusen",
-    "2026-01-24 Leverkusen 1:0 Werder Bremen"
-   ]
+   "heimbilanz": "0S 3U 3N, 0:4 Tore",
+   "auswaertsbilanz": "1S 1U 5N, 9:21 Tore",
+   "duelle_vorsaison": []
   }
  ]
 }
