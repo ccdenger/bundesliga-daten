@@ -12185,7 +12185,7 @@
    "tla": null,
    "wikidataId": "Q38245"
   },
-  "lastUpdateDateTime": "2026-12-12T20:27:23.273",
+  "lastUpdateDateTime": "2026-12-13T08:15:25.573",
   "matchIsFinished": true,
   "matchResults": [
    {
@@ -12215,8 +12215,8 @@
     "scoreTeam1": 1,
     "scoreTeam2": 0,
     "matchMinute": 6,
-    "goalGetterID": 16301,
-    "goalGetterName": "Neuhaus",
+    "goalGetterID": 18655,
+    "goalGetterName": "F. Neuhaus",
     "scoringTeamId": 87,
     "isPenalty": false,
     "isOwnGoal": false,
