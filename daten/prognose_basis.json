@@ -1,12 +1,12 @@
 {
- "erstellt": "2026-12-19T13:14:32Z",
+ "erstellt": "2026-12-19T17:39:37Z",
  "saison": 2026,
  "spieltag": 15,
  "erster_anpfiff": "2027-01-08T20:30",
  "modell": {
-  "heimfaktor": 1.3637,
-  "torbasis": 1.3091,
-  "trainingsspiele": 424,
+  "heimfaktor": 1.3604,
+  "torbasis": 1.3131,
+  "trainingsspiele": 428,
   "vorsaison_gewicht": 0.3,
   "schrumpfung": 2.0,
   "punkteschema": "4 exakt / 3 Tordifferenz / 2 Tendenz"
@@ -20,44 +20,44 @@
    "heim_kurz_api": "Dortmund",
    "auswaerts_kurz_api": "Mainz",
    "anpfiff": "2027-01-08T20:30",
-   "lambda_heim": 2.358,
-   "lambda_auswaerts": 0.799,
-   "p_heimsieg": 0.7212,
-   "p_remis": 0.1695,
-   "p_auswaertssieg": 0.1092,
+   "lambda_heim": 2.385,
+   "lambda_auswaerts": 0.804,
+   "p_heimsieg": 0.7246,
+   "p_remis": 0.1674,
+   "p_auswaertssieg": 0.108,
    "modelltipp": {
     "heim": 2,
     "auswaerts": 0,
     "text": "2:0",
-    "erwartete_punkte": 1.772
+    "erwartete_punkte": 1.778
    },
    "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "2:0",
-     "p": 0.1183
+     "p": 0.1172
     },
     {
      "ergebnis": "1:0",
-     "p": 0.1003
+     "p": 0.0983
     },
     {
      "ergebnis": "2:1",
-     "p": 0.0945
+     "p": 0.0942
     },
     {
      "ergebnis": "3:0",
-     "p": 0.093
+     "p": 0.0932
     },
     {
      "ergebnis": "1:1",
-     "p": 0.0802
+     "p": 0.079
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 1,
+     "platz": 2,
      "punkte": 30,
      "spiele": 13,
      "tore": 23,
@@ -66,10 +66,10 @@
     },
     "auswaerts": {
      "platz": 12,
-     "punkte": 16,
-     "spiele": 13,
-     "tore": 25,
-     "gegentore": 28,
+     "punkte": 17,
+     "spiele": 14,
+     "tore": 27,
+     "gegentore": 30,
      "diff": -3
     }
    },
@@ -109,12 +109,6 @@
     "auswaerts": [
      {
       "zeichen": "N",
-      "ort": "H",
-      "gegner": "Bayern",
-      "ergebnis": "1:2"
-     },
-     {
-      "zeichen": "N",
       "ort": "A",
       "gegner": "Augsburg",
       "ergebnis": "1:3"
@@ -136,6 +130,12 @@
       "ort": "H",
       "gegner": "Freiburg",
       "ergebnis": "1:4"
+     },
+     {
+      "zeichen": "U",
+      "ort": "H",
+      "gegner": "Köln",
+      "ergebnis": "2:2"
      }
     ]
    },
@@ -154,11 +154,11 @@
    "heim_kurz_api": "Stuttgart",
    "auswaerts_kurz_api": "Augsburg",
    "anpfiff": "2027-01-09T15:30",
-   "lambda_heim": 2.283,
-   "lambda_auswaerts": 1.608,
-   "p_heimsieg": 0.5298,
-   "p_remis": 0.1999,
-   "p_auswaertssieg": 0.2703,
+   "lambda_heim": 2.32,
+   "lambda_auswaerts": 1.638,
+   "p_heimsieg": 0.531,
+   "p_remis": 0.198,
+   "p_auswaertssieg": 0.271,
    "modelltipp": {
     "heim": 2,
     "auswaerts": 1,
@@ -170,15 +170,15 @@
    "top_ergebnisse": [
     {
      "ergebnis": "2:1",
-     "p": 0.0856
+     "p": 0.0842
     },
     {
      "ergebnis": "1:1",
-     "p": 0.075
+     "p": 0.0726
     },
     {
      "ergebnis": "2:2",
-     "p": 0.0688
+     "p": 0.069
     },
     {
      "ergebnis": "3:1",
@@ -186,12 +186,12 @@
     },
     {
      "ergebnis": "1:2",
-     "p": 0.0603
+     "p": 0.0594
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 10,
+     "platz": 11,
      "punkte": 17,
      "spiele": 13,
      "tore": 21,
@@ -199,12 +199,12 @@
      "diff": -2
     },
     "auswaerts": {
-     "platz": 9,
-     "punkte": 18,
-     "spiele": 13,
-     "tore": 31,
-     "gegentore": 25,
-     "diff": 6
+     "platz": 6,
+     "punkte": 21,
+     "spiele": 14,
+     "tore": 34,
+     "gegentore": 27,
+     "diff": 7
     }
    },
    "form": {
@@ -242,12 +242,6 @@
     ],
     "auswaerts": [
      {
-      "zeichen": "N",
-      "ort": "A",
-      "gegner": "Leipzig",
-      "ergebnis": "2:5"
-     },
-     {
       "zeichen": "S",
       "ort": "H",
       "gegner": "Mainz",
@@ -270,6 +264,12 @@
       "ort": "A",
       "gegner": "Dortmund",
       "ergebnis": "2:4"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Paderborn",
+      "ergebnis": "3:2"
      }
     ]
    },
@@ -288,44 +288,44 @@
    "heim_kurz_api": "Hoffenheim",
    "auswaerts_kurz_api": "Elversberg",
    "anpfiff": "2027-01-09T15:30",
-   "lambda_heim": 2.42,
-   "lambda_auswaerts": 1.843,
-   "p_heimsieg": 0.5099,
-   "p_remis": 0.1934,
-   "p_auswaertssieg": 0.2967,
+   "lambda_heim": 2.391,
+   "lambda_auswaerts": 1.733,
+   "p_heimsieg": 0.5259,
+   "p_remis": 0.1947,
+   "p_auswaertssieg": 0.2795,
    "modelltipp": {
     "heim": 2,
     "auswaerts": 1,
     "text": "2:1",
-    "erwartete_punkte": 1.288
+    "erwartete_punkte": 1.329
    },
    "zuversicht": "mittel",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "2:1",
-     "p": 0.076
+     "p": 0.0801
     },
     {
      "ergebnis": "2:2",
-     "p": 0.07
+     "p": 0.0694
     },
     {
      "ergebnis": "1:1",
-     "p": 0.0628
+     "p": 0.067
     },
     {
      "ergebnis": "3:1",
-     "p": 0.0613
+     "p": 0.0639
     },
     {
      "ergebnis": "1:2",
-     "p": 0.0579
+     "p": 0.0581
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 13,
+     "platz": 14,
      "punkte": 16,
      "spiele": 13,
      "tore": 20,
@@ -333,11 +333,11 @@
      "diff": -4
     },
     "auswaerts": {
-     "platz": 8,
-     "punkte": 19,
-     "spiele": 13,
-     "tore": 26,
-     "gegentore": 27,
+     "platz": 7,
+     "punkte": 20,
+     "spiele": 14,
+     "tore": 27,
+     "gegentore": 28,
      "diff": -1
     }
    },
@@ -377,12 +377,6 @@
     "auswaerts": [
      {
       "zeichen": "N",
-      "ort": "A",
-      "gegner": "Dortmund",
-      "ergebnis": "1:2"
-     },
-     {
-      "zeichen": "N",
       "ort": "H",
       "gegner": "Freiburg",
       "ergebnis": "0:1"
@@ -404,6 +398,12 @@
       "ort": "A",
       "gegner": "Paderborn",
       "ergebnis": "4:1"
+     },
+     {
+      "zeichen": "U",
+      "ort": "H",
+      "gegner": "HSV",
+      "ergebnis": "1:1"
      }
     ]
    },
@@ -419,49 +419,49 @@
    "heim_kurz_api": "Frankfurt",
    "auswaerts_kurz_api": "S04",
    "anpfiff": "2027-01-09T15:30",
-   "lambda_heim": 1.87,
-   "lambda_auswaerts": 0.793,
-   "p_heimsieg": 0.6288,
-   "p_remis": 0.2184,
-   "p_auswaertssieg": 0.1528,
+   "lambda_heim": 1.856,
+   "lambda_auswaerts": 0.806,
+   "p_heimsieg": 0.6223,
+   "p_remis": 0.2204,
+   "p_auswaertssieg": 0.1573,
    "modelltipp": {
     "heim": 1,
     "auswaerts": 0,
     "text": "1:0",
-    "erwartete_punkte": 1.642
+    "erwartete_punkte": 1.628
    },
    "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "1:0",
-     "p": 0.1304
+     "p": 0.1296
     },
     {
      "ergebnis": "2:0",
-     "p": 0.122
+     "p": 0.1202
     },
     {
      "ergebnis": "1:1",
-     "p": 0.1034
+     "p": 0.1044
     },
     {
      "ergebnis": "2:1",
-     "p": 0.0967
+     "p": 0.0969
     },
     {
      "ergebnis": "3:0",
-     "p": 0.076
+     "p": 0.0744
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 6,
+     "platz": 8,
      "punkte": 20,
-     "spiele": 13,
-     "tore": 22,
-     "gegentore": 25,
-     "diff": -3
+     "spiele": 14,
+     "tore": 23,
+     "gegentore": 29,
+     "diff": -6
     },
     "auswaerts": {
      "platz": 16,
@@ -474,12 +474,6 @@
    },
    "form": {
     "heim": [
-     {
-      "zeichen": "U",
-      "ort": "A",
-      "gegner": "Paderborn",
-      "ergebnis": "2:2"
-     },
      {
       "zeichen": "S",
       "ort": "H",
@@ -503,6 +497,12 @@
       "ort": "A",
       "gegner": "Gladbach",
       "ergebnis": "2:2"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Leverkusen",
+      "ergebnis": "1:4"
      }
     ],
     "auswaerts": [
@@ -550,48 +550,48 @@
    "heim_kurz_api": "Köln",
    "auswaerts_kurz_api": "Freiburg",
    "anpfiff": "2027-01-09T15:30",
-   "lambda_heim": 1.347,
-   "lambda_auswaerts": 1.432,
-   "p_heimsieg": 0.3538,
-   "p_remis": 0.2537,
-   "p_auswaertssieg": 0.3925,
+   "lambda_heim": 1.367,
+   "lambda_auswaerts": 1.44,
+   "p_heimsieg": 0.3573,
+   "p_remis": 0.2522,
+   "p_auswaertssieg": 0.3905,
    "modelltipp": {
     "heim": 0,
     "auswaerts": 1,
     "text": "0:1",
-    "erwartete_punkte": 1.081
+    "erwartete_punkte": 1.074
    },
    "zuversicht": "niedrig",
    "tendenz_offen": true,
    "top_ergebnisse": [
     {
      "ergebnis": "1:1",
-     "p": 0.1198
+     "p": 0.1189
     },
     {
      "ergebnis": "0:1",
-     "p": 0.089
+     "p": 0.0869
     },
     {
      "ergebnis": "1:2",
-     "p": 0.0858
+     "p": 0.0856
     },
     {
      "ergebnis": "1:0",
-     "p": 0.0837
+     "p": 0.0825
     },
     {
      "ergebnis": "2:1",
-     "p": 0.0807
+     "p": 0.0812
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 11,
-     "punkte": 16,
-     "spiele": 13,
-     "tore": 20,
-     "gegentore": 18,
+     "platz": 10,
+     "punkte": 17,
+     "spiele": 14,
+     "tore": 22,
+     "gegentore": 20,
      "diff": 2
     },
     "auswaerts": {
@@ -605,12 +605,6 @@
    },
    "form": {
     "heim": [
-     {
-      "zeichen": "N",
-      "ort": "H",
-      "gegner": "Leverkusen",
-      "ergebnis": "1:2"
-     },
      {
       "zeichen": "U",
       "ort": "A",
@@ -634,6 +628,12 @@
       "ort": "H",
       "gegner": "Leipzig",
       "ergebnis": "4:1"
+     },
+     {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "Mainz",
+      "ergebnis": "2:2"
      }
     ],
     "auswaerts": [
@@ -684,49 +684,49 @@
    "heim_kurz_api": "Paderborn",
    "auswaerts_kurz_api": "Leipzig",
    "anpfiff": "2027-01-09T15:30",
-   "lambda_heim": 1.491,
-   "lambda_auswaerts": 1.838,
-   "p_heimsieg": 0.3149,
-   "p_remis": 0.2257,
-   "p_auswaertssieg": 0.4594,
+   "lambda_heim": 1.549,
+   "lambda_auswaerts": 1.911,
+   "p_heimsieg": 0.3155,
+   "p_remis": 0.2208,
+   "p_auswaertssieg": 0.4638,
    "modelltipp": {
     "heim": 1,
     "auswaerts": 2,
     "text": "1:2",
-    "erwartete_punkte": 1.217
+    "erwartete_punkte": 1.222
    },
    "zuversicht": "mittel",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "1:1",
-     "p": 0.0982
+     "p": 0.093
     },
     {
      "ergebnis": "1:2",
-     "p": 0.0902
+     "p": 0.0889
     },
     {
      "ergebnis": "2:1",
-     "p": 0.0732
+     "p": 0.0721
     },
     {
      "ergebnis": "2:2",
-     "p": 0.0673
+     "p": 0.0689
     },
     {
      "ergebnis": "0:1",
-     "p": 0.0658
+     "p": 0.0601
     }
    ],
    "tabelle": {
     "heim": {
      "platz": 15,
      "punkte": 13,
-     "spiele": 13,
-     "tore": 17,
-     "gegentore": 21,
-     "diff": -4
+     "spiele": 14,
+     "tore": 19,
+     "gegentore": 24,
+     "diff": -5
     },
     "auswaerts": {
      "platz": 5,
@@ -739,12 +739,6 @@
    },
    "form": {
     "heim": [
-     {
-      "zeichen": "U",
-      "ort": "H",
-      "gegner": "Frankfurt",
-      "ergebnis": "2:2"
-     },
      {
       "zeichen": "N",
       "ort": "A",
@@ -768,6 +762,12 @@
       "ort": "H",
       "gegner": "Elversberg",
       "ergebnis": "1:4"
+     },
+     {
+      "zeichen": "N",
+      "ort": "A",
+      "gegner": "Augsburg",
+      "ergebnis": "2:3"
      }
     ],
     "auswaerts": [
@@ -815,23 +815,23 @@
    "heim_kurz_api": "Gladbach",
    "auswaerts_kurz_api": "Bayern",
    "anpfiff": "2027-01-09T18:30",
-   "lambda_heim": 0.993,
+   "lambda_heim": 0.991,
    "lambda_auswaerts": 2.967,
-   "p_heimsieg": 0.0953,
-   "p_remis": 0.1334,
-   "p_auswaertssieg": 0.7713,
+   "p_heimsieg": 0.0951,
+   "p_remis": 0.1333,
+   "p_auswaertssieg": 0.7716,
    "modelltipp": {
     "heim": 0,
     "auswaerts": 2,
     "text": "0:2",
-    "erwartete_punkte": 1.824
+    "erwartete_punkte": 1.825
    },
    "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "0:2",
-     "p": 0.0839
+     "p": 0.0841
     },
     {
      "ergebnis": "1:2",
@@ -839,7 +839,7 @@
     },
     {
      "ergebnis": "0:3",
-     "p": 0.083
+     "p": 0.0832
     },
     {
      "ergebnis": "1:3",
@@ -847,7 +847,7 @@
     },
     {
      "ergebnis": "0:4",
-     "p": 0.0616
+     "p": 0.0617
     }
    ],
    "tabelle": {
@@ -860,7 +860,7 @@
      "diff": -16
     },
     "auswaerts": {
-     "platz": 2,
+     "platz": 3,
      "punkte": 29,
      "spiele": 14,
      "tore": 34,
@@ -949,27 +949,27 @@
    "heim_kurz_api": "Bremen",
    "auswaerts_kurz_api": "Union Berlin",
    "anpfiff": "2027-01-10T15:30",
-   "lambda_heim": 2.089,
-   "lambda_auswaerts": 0.937,
-   "p_heimsieg": 0.6391,
-   "p_remis": 0.2014,
-   "p_auswaertssieg": 0.1595,
+   "lambda_heim": 2.083,
+   "lambda_auswaerts": 0.935,
+   "p_heimsieg": 0.6381,
+   "p_remis": 0.202,
+   "p_auswaertssieg": 0.1599,
    "modelltipp": {
     "heim": 1,
     "auswaerts": 0,
     "text": "1:0",
-    "erwartete_punkte": 1.618
+    "erwartete_punkte": 1.617
    },
    "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "2:0",
-     "p": 0.1059
+     "p": 0.106
     },
     {
      "ergebnis": "1:0",
-     "p": 0.1014
+     "p": 0.1018
     },
     {
      "ergebnis": "2:1",
@@ -977,16 +977,16 @@
     },
     {
      "ergebnis": "1:1",
-     "p": 0.095
+     "p": 0.0953
     },
     {
      "ergebnis": "3:0",
-     "p": 0.0737
+     "p": 0.0736
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 7,
+     "platz": 9,
      "punkte": 19,
      "spiele": 14,
      "tore": 25,
@@ -1083,67 +1083,61 @@
    "heim_kurz_api": "HSV",
    "auswaerts_kurz_api": "Leverkusen",
    "anpfiff": "2027-01-10T17:30",
-   "lambda_heim": 1.112,
-   "lambda_auswaerts": 2.111,
-   "p_heimsieg": 0.1927,
-   "p_remis": 0.205,
-   "p_auswaertssieg": 0.6024,
+   "lambda_heim": 1.095,
+   "lambda_auswaerts": 2.071,
+   "p_heimsieg": 0.1939,
+   "p_remis": 0.2079,
+   "p_auswaertssieg": 0.5983,
    "modelltipp": {
     "heim": 1,
     "auswaerts": 2,
     "text": "1:2",
-    "erwartete_punkte": 1.533
+    "erwartete_punkte": 1.527
    },
    "zuversicht": "hoch",
    "tendenz_offen": false,
    "top_ergebnisse": [
     {
      "ergebnis": "1:2",
-     "p": 0.0987
+     "p": 0.099
     },
     {
      "ergebnis": "1:1",
-     "p": 0.0935
+     "p": 0.0956
     },
     {
      "ergebnis": "0:2",
-     "p": 0.0887
+     "p": 0.0905
     },
     {
      "ergebnis": "0:1",
-     "p": 0.0841
+     "p": 0.0874
     },
     {
      "ergebnis": "1:3",
-     "p": 0.0694
+     "p": 0.0684
     }
    ],
    "tabelle": {
     "heim": {
-     "platz": 14,
-     "punkte": 16,
-     "spiele": 13,
-     "tore": 13,
-     "gegentore": 28,
+     "platz": 13,
+     "punkte": 17,
+     "spiele": 14,
+     "tore": 14,
+     "gegentore": 29,
      "diff": -15
     },
     "auswaerts": {
-     "platz": 3,
-     "punkte": 28,
-     "spiele": 13,
-     "tore": 32,
-     "gegentore": 19,
-     "diff": 13
+     "platz": 1,
+     "punkte": 31,
+     "spiele": 14,
+     "tore": 36,
+     "gegentore": 20,
+     "diff": 16
     }
    },
    "form": {
     "heim": [
-     {
-      "zeichen": "S",
-      "ort": "H",
-      "gegner": "Gladbach",
-      "ergebnis": "3:1"
-     },
      {
       "zeichen": "N",
       "ort": "A",
@@ -1167,15 +1161,15 @@
       "ort": "H",
       "gegner": "Schalke",
       "ergebnis": "1:3"
+     },
+     {
+      "zeichen": "U",
+      "ort": "A",
+      "gegner": "Elversberg",
+      "ergebnis": "1:1"
      }
     ],
     "auswaerts": [
-     {
-      "zeichen": "S",
-      "ort": "A",
-      "gegner": "Köln",
-      "ergebnis": "2:1"
-     },
      {
       "zeichen": "S",
       "ort": "H",
@@ -1199,6 +1193,12 @@
       "ort": "A",
       "gegner": "Werder Bremen",
       "ergebnis": "3:0"
+     },
+     {
+      "zeichen": "S",
+      "ort": "H",
+      "gegner": "Frankfurt",
+      "ergebnis": "4:1"
      }
     ]
    },
