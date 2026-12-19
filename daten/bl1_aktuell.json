@@ -13208,16 +13208,64 @@
    "tla": null,
    "wikidataId": "Q41420"
   },
-  "lastUpdateDateTime": "2026-12-06T01:12:09.837",
-  "matchIsFinished": false,
-  "matchResults": [],
-  "goals": [],
+  "lastUpdateDateTime": "2026-12-19T20:24:32.69",
+  "matchIsFinished": true,
+  "matchResults": [
+   {
+    "resultID": 133097,
+    "resultName": "Halbzeit",
+    "pointsTeam1": 1,
+    "pointsTeam2": 0,
+    "resultOrderID": 1,
+    "resultTypeID": 1,
+    "resultTypeKind": "HalfTime",
+    "resultDescription": "Ergebnis nach Ende der ersten Halbzeit"
+   },
+   {
+    "resultID": 133098,
+    "resultName": "Endergebnis",
+    "pointsTeam1": 2,
+    "pointsTeam2": 0,
+    "resultOrderID": 2,
+    "resultTypeID": 2,
+    "resultTypeKind": "After90Minutes",
+    "resultDescription": "Ergebnis nach Ende der offiziellen Spielzeit"
+   }
+  ],
+  "goals": [
+   {
+    "goalID": 156201,
+    "scoreTeam1": 1,
+    "scoreTeam2": 0,
+    "matchMinute": 10,
+    "goalGetterID": 18782,
+    "goalGetterName": "C. Nkunku",
+    "scoringTeamId": 1635,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   },
+   {
+    "goalID": 156203,
+    "scoreTeam1": 2,
+    "scoreTeam2": 0,
+    "matchMinute": 81,
+    "goalGetterID": 18782,
+    "goalGetterName": "C. Nkunku",
+    "scoringTeamId": 1635,
+    "isPenalty": false,
+    "isOwnGoal": false,
+    "isOvertime": false,
+    "comment": null
+   }
+  ],
   "location": {
    "locationID": 478,
    "locationCity": "Leipzig",
    "locationStadium": "Red Bull Arena"
   },
-  "numberOfViewers": null
+  "numberOfViewers": 47800
  },
  {
   "matchID": 83276,
