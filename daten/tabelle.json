@@ -17,6 +17,23 @@
   "wikidataId": "Q104761"
  },
  {
+  "teamInfoId": 112,
+  "teamName": "SC Freiburg",
+  "shortName": "Freiburg",
+  "teamIconUrl": "https://i.imgur.com/r3mvi0h.png",
+  "points": 30,
+  "opponentGoals": 15,
+  "goals": 30,
+  "matches": 14,
+  "won": 9,
+  "lost": 2,
+  "draw": 3,
+  "goalDiff": 15,
+  "teamId": 112,
+  "tla": null,
+  "wikidataId": "Q106394"
+ },
+ {
   "teamInfoId": 7,
   "teamName": "Borussia Dortmund",
   "shortName": "Dortmund",
@@ -49,23 +66,6 @@
   "teamId": 40,
   "tla": null,
   "wikidataId": "Q15789"
- },
- {
-  "teamInfoId": 112,
-  "teamName": "SC Freiburg",
-  "shortName": "Freiburg",
-  "teamIconUrl": "https://i.imgur.com/r3mvi0h.png",
-  "points": 27,
-  "opponentGoals": 14,
-  "goals": 28,
-  "matches": 13,
-  "won": 8,
-  "lost": 2,
-  "draw": 3,
-  "goalDiff": 14,
-  "teamId": 112,
-  "tla": null,
-  "wikidataId": "Q106394"
  },
  {
   "teamInfoId": 1635,
@@ -153,6 +153,23 @@
   "wikidataId": null
  },
  {
+  "teamInfoId": 175,
+  "teamName": "TSG Hoffenheim",
+  "shortName": "Hoffenheim",
+  "teamIconUrl": "https://i.imgur.com/gF0PfEl.png",
+  "points": 19,
+  "opponentGoals": 25,
+  "goals": 25,
+  "matches": 14,
+  "won": 6,
+  "lost": 7,
+  "draw": 1,
+  "goalDiff": 0,
+  "teamId": 175,
+  "tla": null,
+  "wikidataId": null
+ },
+ {
   "teamInfoId": 65,
   "teamName": "1. FC Köln",
   "shortName": "Köln",
@@ -168,23 +185,6 @@
   "teamId": 65,
   "tla": null,
   "wikidataId": "Q104770"
- },
- {
-  "teamInfoId": 16,
-  "teamName": "VfB Stuttgart",
-  "shortName": "Stuttgart",
-  "teamIconUrl": "https://i.imgur.com/v0tkpNx.png",
-  "points": 17,
-  "opponentGoals": 23,
-  "goals": 21,
-  "matches": 13,
-  "won": 5,
-  "lost": 6,
-  "draw": 2,
-  "goalDiff": -2,
-  "teamId": 16,
-  "tla": null,
-  "wikidataId": "Q4512"
  },
  {
   "teamInfoId": 81,
@@ -204,6 +204,23 @@
   "wikidataId": "Q105254"
  },
  {
+  "teamInfoId": 16,
+  "teamName": "VfB Stuttgart",
+  "shortName": "Stuttgart",
+  "teamIconUrl": "https://i.imgur.com/v0tkpNx.png",
+  "points": 17,
+  "opponentGoals": 25,
+  "goals": 22,
+  "matches": 14,
+  "won": 5,
+  "lost": 7,
+  "draw": 2,
+  "goalDiff": -3,
+  "teamId": 16,
+  "tla": null,
+  "wikidataId": "Q4512"
+ },
+ {
   "teamInfoId": 100,
   "teamName": "Hamburger SV",
   "shortName": "HSV",
@@ -219,23 +236,6 @@
   "teamId": 100,
   "tla": null,
   "wikidataId": "Q51974"
- },
- {
-  "teamInfoId": 175,
-  "teamName": "TSG Hoffenheim",
-  "shortName": "Hoffenheim",
-  "teamIconUrl": "https://i.imgur.com/gF0PfEl.png",
-  "points": 16,
-  "opponentGoals": 24,
-  "goals": 20,
-  "matches": 13,
-  "won": 5,
-  "lost": 7,
-  "draw": 1,
-  "goalDiff": -4,
-  "teamId": 175,
-  "tla": null,
-  "wikidataId": null
  },
  {
   "teamInfoId": 31,
@@ -277,13 +277,13 @@
   "shortName": "Union Berlin",
   "teamIconUrl": "https://assets.dfb.de/uploads/000/018/232/small_union-Berlin.jpg",
   "points": 7,
-  "opponentGoals": 32,
-  "goals": 11,
-  "matches": 13,
+  "opponentGoals": 37,
+  "goals": 12,
+  "matches": 14,
   "won": 1,
-  "lost": 8,
+  "lost": 9,
   "draw": 4,
-  "goalDiff": -21,
+  "goalDiff": -25,
   "teamId": 80,
   "tla": null,
   "wikidataId": "Q141971"
